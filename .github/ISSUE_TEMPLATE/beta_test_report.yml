@@ -21,6 +21,7 @@ body:
     attributes:
       label: Original stock firmware
       options:
+        - Innioasis Y2 3.2FM
         - Innioasis Y2 3.1.7
         - Another Y2 firmware version
         - Unknown
@@ -30,7 +31,8 @@ body:
     id: beta
     attributes:
       label: Tested build
-      placeholder: Beta v0.1.0 / V88
+      placeholder: v0.2.5-beta
+      description: Include the exact tag, archive name, OS, updater version and installation method. Redact personal details.
     validations:
       required: true
   - type: checkboxes

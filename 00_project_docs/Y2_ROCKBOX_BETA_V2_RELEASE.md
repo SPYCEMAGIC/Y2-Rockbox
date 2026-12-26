@@ -1,3 +1,5 @@
+> **Historical Beta V2 only.** This Stock 3.1.7 update-only document does not apply to V2.5. [V2.5 erases internal data](https://github.com/SPYCEMAGIC/Y2-Rockbox/blob/v0.2.5-beta/00_project_docs/Y2_ROCKBOX_V2_5_PUBLIC_INSTALL_GUIDE.md). Avoid mirrored Beta V2 portable installers pending safety review. Never mix these packages.
+
 # Y2 Rockbox Beta V2 Release
 
 Updated: 2026-09-06
