@@ -6,6 +6,10 @@ On the Innioasis Y2, you can choose Rockbox or the original Stock player at boot
 
 > **Avoid the mirrored Beta V2 portable installers.** They are under safety review. A full erase with a five-image update can leave your player unable to boot.
 
+Use a trusted computer for USB connections. The V2.5 boot image requests Android debugging alongside USB storage. Use a charge-only cable or charger when you only need power.
+
+See [support answers and known limitations](00_project_docs/Y2_SUPPORT.md) for installation questions, library scanning, playback and the verified source checkout.
+
 ## V2.5 prerelease · v0.2.5-beta
 
 This clean install includes the Stock 3.2FM base. It resets internal user data and cache. The September 2026 tests started from restored Stock 3.2FM. Those tests covered the macOS handoff to the Innioasis Y2 Install Tool and the Windows route with Updater CE 2.0.4. Other starting states, newer installers, portable bundles and Linux need separate verification.
