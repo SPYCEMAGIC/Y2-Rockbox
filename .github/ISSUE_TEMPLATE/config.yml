@@ -1,8 +1,8 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Read the Beta v0.1.0 guide
-    url: https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/tag/v0.1.0-beta
-    about: Read the flashing guide, limitations, and recovery instructions before reporting a problem.
+  - name: V2.5 clean install erases internal data
+    url: https://github.com/SPYCEMAGIC/Y2-Rockbox/blob/v0.2.5-beta/00_project_docs/Y2_ROCKBOX_V2_5_PUBLIC_INSTALL_GUIDE.md
+    about: Check the exact version and backup requirements before installing.
   - name: Recovery and troubleshooting
     url: https://github.com/SPYCEMAGIC/Y2-Rockbox#recovery-and-troubleshooting
     about: Start here if the player does not boot, storage is missing, or flashing failed.

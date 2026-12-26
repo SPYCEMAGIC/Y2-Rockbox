@@ -8,15 +8,16 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for testing Y2 Rockbox. This beta is only intended for the Innioasis Y2 running official firmware 3.1.7.
+        Innioasis Y2 only. V2.5 erases internal user data. Beta V2 is a separate guarded update for Stock 3.1.7.
 
-        If the player is currently unsafe to use, stop testing and restore the official firmware. Do not upload files containing personal information.
+        If the install failed, preserve logs and stop before retrying. Never interrupt an active write. Do not upload files containing personal information.
   - type: dropdown
     id: firmware
     attributes:
       label: Original stock firmware
       description: Which firmware was installed before flashing the beta?
       options:
+        - Innioasis Y2 3.2FM
         - Innioasis Y2 3.1.7
         - Another Y2 firmware version
         - Unknown
@@ -26,8 +27,8 @@ body:
     id: beta
     attributes:
       label: Y2 Rockbox build
-      description: Enter the release or build name, such as Beta v0.1.0 / V88.
-      placeholder: Beta v0.1.0 / V88
+      placeholder: v0.2.5-beta
+      description: Include the exact tag, archive name, OS, updater version and installation method. Redact personal details.
     validations:
       required: true
   - type: textarea
