@@ -8,6 +8,10 @@ The reviewed player snapshot includes database generation staging, folder and pi
 
 The project now has a creator guide, private reporting, contribution and conduct policies, and safety checks for public files. The release hold remains in effect. This work does not change installed firmware.
 
+## V2.5 source correction · 28 December 2026
+
+The [updated source archive](README.md#v25-prerelease--v025-beta) replaces the original source ZIP for privacy and build portability. The historical player compiles from extracted source with the documented local SDK. The comparison checks Android code, native components, helpers and separately rebuilt historical plugin variants. The generated resources differ from the historical pack. No new firmware, signing, installer or tag change accompanies this correction.
+
 ## Historical versions
 
 | Version | Scope |

@@ -32,6 +32,10 @@ The player build is separate from a complete firmware package. The historical 00
 
 ## V2.5 prerelease · v0.2.5-beta
 
+**For source review**, use the [V2.5 source revision 07](https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.5-beta/Y2-Rockbox-V2.5-Source-r07.zip) and [release checksums](https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.5-beta/SHA256SUMS.txt). This replacement removes machine-specific records and includes the populated player, clean unsigned build and component checks. GitHub’s automatic tag snapshots omit the player submodule and may retain historical metadata. Avoid redistributing them or the retired ZIP.
+
+The source ZIP SHA-256 is `8f188575c5f0813d9a4c9439367db3a21752b1164266b15ef7bcb50552e6abee`. See the included README for prerequisites and differences in bundled fonts, themes and plugin layouts. Do not install development outputs. The firmware bytes and prerelease status are unchanged.
+
 This clean install includes the Stock 3.2FM base. It resets internal user data and cache. The September 2026 tests started from restored Stock 3.2FM. Those tests covered the macOS handoff to the Innioasis Y2 Install Tool and the Windows route with Updater CE 2.0.4. Other starting states, newer installers, portable bundles and Linux need separate verification.
 
 The project firmware archive is `rom_y2.zip` (361,644,736 bytes). Its SHA-256 is

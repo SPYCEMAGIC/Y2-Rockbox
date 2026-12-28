@@ -6,7 +6,7 @@
 
 | Reference | What it establishes |
 |---|---|
-| V2.5 beta, tag `v0.2.5-beta` | Historical Stock 3.2FM baseline. The [player source](https://github.com/SPYCEMAGIC/rockbox-y1/tree/573485e9903ee01d0039558c355bb259cb509e1e) is the starting point for comparisons. Use the player checkout for code review. Avoid redistributing old project archives containing machine-specific records. |
+| V2.5 beta, tag `v0.2.5-beta` | Historical Stock 3.2FM baseline. The [player source](https://github.com/SPYCEMAGIC/rockbox-y1/tree/573485e9903ee01d0039558c355bb259cb509e1e) is the starting point for comparisons. Use the [V2.5 source revision 07](https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.5-beta/Y2-Rockbox-V2.5-Source-r07.zip) for offline compilation. Avoid redistributing earlier project archives containing machine-specific records. |
 | Private player builds through 150 | Experimental boot, receiver and UX observations across multiple revisions on one unit. No single image passed all three priorities. |
 | [Public development player 151](https://github.com/SPYCEMAGIC/rockbox-y1/tree/bb96ae69924f9c9c3e4c710034225acd3d4e44d4) | Android application version code. The checkout provides buildable player source and host checks. It excludes the private receiver, modified boot image and early display experiments. |
 | Proposed V2.6 | Next integration target in the V2 series. The maintenance goal is reliable behaviour on the existing base. Reserve `v0.2.6` for a qualified stable release. Keep intermediate builds private and out of updater feeds. |
