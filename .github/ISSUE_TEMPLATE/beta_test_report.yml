@@ -7,13 +7,16 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thank you for helping test the beta. Successful reports are valuable too: they show whether the build behaves consistently across different Y2 units.
+        This form is public. Use invented examples and a short text summary only. Do not attach raw logs, backups, identifying screenshots, keys, private messages or media. For security issues use [private reporting](https://github.com/SPYCEMAGIC/Y2-Rockbox/security/advisories/new).
+
+
+        Report an existing observation only. Do not install or repeat a write for this form.
   - type: input
     id: device
     attributes:
       label: Device details
-      description: Enter any model, capacity, purchase date, or hardware details you know.
-      placeholder: Innioasis Y2, capacity/colour/approximate purchase date
+      description: Give model and capacity only. Omit serial numbers, receipts and purchase details.
+      placeholder: Innioasis Y2, capacity in GB
     validations:
       required: true
   - type: dropdown
@@ -72,5 +75,5 @@ body:
       options:
         - label: This report is based on testing I personally performed on an Innioasis Y2.
           required: true
-        - label: I removed personal information from anything attached.
+        - label: I have excluded personal data and private files.
           required: true

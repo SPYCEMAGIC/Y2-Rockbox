@@ -1,3 +1,5 @@
+> **Historical record.** For current guidance use [support](Y2_SUPPORT.md) or [the creator guide](CREATOR_GUIDE.md). Do not run these instructions on a player.
+
 # Public Install Strategy
 
 Updated: 2026-09-06

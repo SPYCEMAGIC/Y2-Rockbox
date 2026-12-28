@@ -1,6 +1,6 @@
 # Innioasis Y2 support
 
-Updated 26 December 2026. **V2.5 is a prerelease. Its clean installation erases internal data.** The next firmware release is on hold. Development results below describe private tests. They do not change the firmware on your player.
+Updated 28 December 2026. **V2.5 is a prerelease. Its clean installation erases internal data.** The next firmware release is on hold. Development checks below cover source or isolated tests. They do not change the firmware on your player.
 
 ## Installation and recovery
 
@@ -21,7 +21,7 @@ The [Neo catalogue](https://github.com/y1-community/updater-ce-neo/blob/86e42f2f
 | Report | What to do on existing firmware |
 |---|---|
 | [SD tracks missing](https://github.com/SPYCEMAGIC/Y2-Rockbox/issues/10) or [zero files without a card](https://github.com/SPYCEMAGIC/Y2-Rockbox/issues/13) | Try Files to browse existing music directly. Some users report success with a top-level Music folder. Keep original files and backups. A missing first search path can prevent later locations from being scanned. The folder selector is also absent from the V2.5 app. |
-| [Large library crashes](https://github.com/SPYCEMAGIC/Y2-Rockbox/issues/12) | Avoid repeatedly rebuilding a working library. Report approximate track count, maximum folder depth, filesystem and whether the failure occurred while scanning, committing or reopening. Private host tests now cover 11,000 tracks. Device verification is pending. |
+| [Large library crashes](https://github.com/SPYCEMAGIC/Y2-Rockbox/issues/12) | Avoid repeatedly rebuilding a working library. Report approximate track count, maximum folder depth, filesystem and whether the failure occurred while scanning, committing or reopening. Public host tests now cover 11,000 tracks. Device verification is pending. |
 | [Pitch screen](https://github.com/SPYCEMAGIC/Y2-Rockbox/issues/14) | The V2.5 package lacks the pitch viewer. A private build restores it. For books, files ordered by chapter are a practical way to navigate with Previous and Next. Dedicated speed and chapter controls remain in development. |
 | [FM Radio](https://github.com/SPYCEMAGIC/Y2-Rockbox/issues/17) | If Android refuses the launch, use the Stock radio on supported variants. Please do not change system permissions. A private change improves launch feedback. Tuner operation and return to playback still need testing. |
 | [Bluetooth](https://github.com/SPYCEMAGIC/Y2-Rockbox/issues/7) | Report pairing, audio, play/pause, track controls and reconnect separately. Include which player handled pairing. Omit Bluetooth names and addresses. |
@@ -36,13 +36,11 @@ Thank you for the [updater artwork suggestion](https://github.com/SPYCEMAGIC/Y2-
 
 ### How can I inspect the exact V2.5 player source?
 
-The following anonymous checkout was verified on 26 December 2026.
+For the historical player alone, use the public source revision below. For new contributions follow the [current guide](CREATOR_GUIDE.md).
 
 ```sh
-git clone --depth 1 --branch v0.2.5-beta https://github.com/SPYCEMAGIC/Y2-Rockbox.git
-cd Y2-Rockbox
-git submodule update --init --depth 1
-git submodule status
+git clone --depth 1 --branch source/y2-v2.5-573485e https://github.com/SPYCEMAGIC/rockbox-y1.git y2-v25-player
+git -C y2-v25-player rev-parse HEAD
 ```
 
-The parent is `cc5cde73b452ea545cfd11943db2955d297fc385`. The [player revision](https://github.com/SPYCEMAGIC/rockbox-y1/commit/573485e9903ee01d0039558c355bb259cb509e1e) is `573485e9903ee01d0039558c355bb259cb509e1e`. This verifies source retrieval. Reproducing the shipped firmware also requires the matching toolchain, resources and vendor inputs. See [licensing](../README.md#licensing).
+The expected revision is `573485e9903ee01d0039558c355bb259cb509e1e`. The player checkout does not include vendor firmware or a complete installation package. Verify [licensing](../README.md#licensing) before sharing changes.

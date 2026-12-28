@@ -7,7 +7,10 @@ body:
   - type: markdown
     attributes:
       value: |
-        Feature requests are welcome. Please explain the user problem first; implementation may be limited by the Y2 hardware, Android 4.4.2, or Rockbox itself.
+        This form is public. Use invented examples and a short text summary only. Do not attach raw logs, backups, identifying screenshots, keys, private messages or media. For security issues use [private reporting](https://github.com/SPYCEMAGIC/Y2-Rockbox/security/advisories/new).
+
+
+        Describe the user problem and how to tell whether it is solved.
   - type: textarea
     id: problem
     attributes:

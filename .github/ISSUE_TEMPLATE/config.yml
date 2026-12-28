@@ -1,5 +1,11 @@
 blank_issues_enabled: false
 contact_links:
+  - name: Private security or privacy report
+    url: https://github.com/SPYCEMAGIC/Y2-Rockbox/security/advisories/new
+    about: Keep sensitive material and device identifiers out of public issues.
+  - name: Creator guide and offline checks
+    url: https://github.com/SPYCEMAGIC/Y2-Rockbox/blob/main/00_project_docs/CREATOR_GUIDE.md
+    about: Build, test and contribute without a device.
   - name: V2.5 clean install erases internal data
     url: https://github.com/SPYCEMAGIC/Y2-Rockbox/blob/v0.2.5-beta/00_project_docs/Y2_ROCKBOX_V2_5_PUBLIC_INSTALL_GUIDE.md
     about: Check the exact version and backup requirements before installing.

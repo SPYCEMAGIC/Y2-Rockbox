@@ -8,6 +8,9 @@ body:
   - type: markdown
     attributes:
       value: |
+        This form is public. Use invented examples and a short text summary only. Do not attach raw logs, backups, identifying screenshots, keys, private messages or media. For security issues use [private reporting](https://github.com/SPYCEMAGIC/Y2-Rockbox/security/advisories/new).
+
+
         Innioasis Y2 only. V2.5 erases internal user data. Beta V2 is a separate guarded update for Stock 3.1.7.
 
         If the install failed, preserve logs and stop before retrying. Never interrupt an active write. Do not upload files containing personal information.
@@ -85,8 +88,8 @@ body:
   - type: textarea
     id: evidence
     attributes:
-      label: Logs, photos, or additional details
-      description: Drag in useful files after checking that they contain no personal information. Do not modify diagnostic files before copying them.
+      label: Sanitised steps or details
+      description: Describe the last visible status in your own words. Keep the original evidence private.
   - type: checkboxes
     id: checks
     attributes:
@@ -96,5 +99,5 @@ body:
           required: true
         - label: I searched the existing issues for the same problem.
           required: true
-        - label: I removed personal information from anything attached.
+        - label: I have excluded personal data and private files.
           required: true

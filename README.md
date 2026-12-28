@@ -1,5 +1,9 @@
 # Rockbox for the Innioasis Y2
 
+**Source development is open. The next firmware is on hold.** This project brings Rockbox to the Innioasis Y2 while keeping the original Stock player accessible.
+
+[Start creating](00_project_docs/CREATOR_GUIDE.md) · [Get support](00_project_docs/Y2_SUPPORT.md) · [Contribute](CONTRIBUTING.md) · [Changes](CHANGELOG.md) · [Security](SECURITY.md)
+
 > **V2.5 erases internal data.** Back up music, playlists, settings and the hidden `.rockbox` folder to a separate computer. Check that the backup opens before you proceed. Stop if you cannot identify your player, package, installer or recovery route.
 
 On the Innioasis Y2, you can choose Rockbox or the original Stock player at boot. Choose the exact version before using a guide. A filename alone cannot identify the firmware.
@@ -12,7 +16,17 @@ See [support answers and known limitations](00_project_docs/Y2_SUPPORT.md) for i
 
 ## Open development
 
-The [Y2 player development branch](https://github.com/SPYCEMAGIC/rockbox-y1/tree/development/y2-player) includes library and audiobook changes with offline tests. See [how to contribute](CONTRIBUTING.md) and the [roadmap](00_project_docs/Y2_ROADMAP.md). SPYCEMAGIC retains control of official releases. The new work is source only. Firmware publication remains on hold.
+[Browse the reviewed Y2 player](11_rockbox_android/rockbox-y1) or [follow the development branch](https://github.com/SPYCEMAGIC/rockbox-y1/tree/development/y2-player). Main pins a reviewed source snapshot. The player fork also hosts historical Y1 code. Use the Y2 branch when contributing.
+
+| Goal | Start here |
+|---|---|
+| Run synthetic tests on a Mac without hardware | [Creator quick start](00_project_docs/CREATOR_GUIDE.md#reproduce-the-reviewed-source) |
+| Build the unsigned Android player | [Isolated build instructions](https://github.com/SPYCEMAGIC/rockbox-y1/blob/development/y2-player/tools/y2-build/README.md) |
+| Design a 480 × 360 skin or test a translation | [Themes and creator tasks](00_project_docs/CREATOR_GUIDE.md#themes) |
+| Understand planned work or official approval | [Roadmap](00_project_docs/Y2_ROADMAP.md) and [release policy](00_project_docs/RELEASE_POLICY.md) |
+| Report an issue | [Public support](https://github.com/SPYCEMAGIC/Y2-Rockbox/issues/new/choose) or [private security reporting](SECURITY.md) |
+
+The player build is separate from a complete firmware package. The historical 00_tools scripts, full-ROM instructions and vendor utilities are outside the contributor workflow. Follow the [code of conduct](CODE_OF_CONDUCT.md). SPYCEMAGIC retains release authority.
 
 ## V2.5 prerelease · v0.2.5-beta
 
@@ -73,5 +87,4 @@ subtree into the existing directory; never replace or delete the whole tree.
 
 Original parent-project code and documentation are licensed under
 GPL-2.0-or-later; see [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md). The
-modified Rockbox submodule retains its upstream licenses. Binary releases carry
-the corresponding source archive and applicable notices.
+modified Rockbox submodule retains its upstream licenses. Each new binary distribution requires a matching source package and applicable notices.

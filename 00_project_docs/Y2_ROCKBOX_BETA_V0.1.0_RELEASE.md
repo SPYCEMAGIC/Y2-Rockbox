@@ -1,3 +1,5 @@
+> **Historical record.** For current guidance use [support](Y2_SUPPORT.md) or [the creator guide](CREATOR_GUIDE.md). Do not run these instructions on a player.
+
 # Y2 Rockbox Beta v0.1.0 Release
 
 Date: 2026-07-29
