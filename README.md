@@ -10,6 +10,10 @@ Use a trusted computer for USB connections. The V2.5 boot image requests Android
 
 See [support answers and known limitations](00_project_docs/Y2_SUPPORT.md) for installation questions, library scanning, playback and the verified source checkout.
 
+## Open development
+
+The [Y2 player development branch](https://github.com/SPYCEMAGIC/rockbox-y1/tree/development/y2-player) includes library and audiobook changes with offline tests. See [how to contribute](CONTRIBUTING.md) and the [roadmap](00_project_docs/Y2_ROADMAP.md). SPYCEMAGIC retains control of official releases. The new work is source only. Firmware publication remains on hold.
+
 ## V2.5 prerelease · v0.2.5-beta
 
 This clean install includes the Stock 3.2FM base. It resets internal user data and cache. The September 2026 tests started from restored Stock 3.2FM. Those tests covered the macOS handoff to the Innioasis Y2 Install Tool and the Windows route with Updater CE 2.0.4. Other starting states, newer installers, portable bundles and Linux need separate verification.
