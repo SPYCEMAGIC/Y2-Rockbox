@@ -1,0 +1,5 @@
+version = 1
+[[annotations]]
+path = ["GOVERNANCE.md", "MAINTAINERS.md", "TRADEMARKS.md", "SUPPORT.md", "THIRD_PARTY_NOTICES.md", "docs/open-source-roadmap.md", "docs/historical-assets.json", "docs/development/README.md", "docs/testing/README.md", "docs/architecture/README.md", "docs/hardware/README.md", "docs/decisions/README.md"]
+SPDX-FileCopyrightText = "2026 Y2 RockBox contributors"
+SPDX-License-Identifier = "GPL-2.0-or-later"

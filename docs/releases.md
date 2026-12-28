@@ -6,7 +6,7 @@
 
 All three official historical releases are prereleases. There is currently no stable release. A request for GitHub’s latest stable release can therefore return no result. Never fall back to the oldest beta or select by filename. Third-party catalogues may still show older release information. Use the exact project tag and corresponding checksums.
 
-Source downloads from mirrors can differ from the official archive. Use the V2.5 revision below for historical review. Earlier source archives are under review. Please avoid redistributing old copies or sharing raw diagnostic records.
+Source downloads from mirrors can differ from the official archive. Use the V2.5 revision below for historical review. Use the corrected Beta V2 source below. The earliest beta remains under review. Please avoid redistributing old copies or sharing raw diagnostic records.
 
 ## V2.5 prerelease · v0.2.5-beta
 
@@ -68,3 +68,7 @@ paused track after USB; this is normal.
 
 Use complete 480x360 Rockbox themes. Merge a theme's complete `.rockbox`
 subtree into the existing directory; never replace or delete the whole tree.
+
+## Beta V2 historical source
+
+Use [revision 04](https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-Source-r04.zip) and [its checksums](https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.0-beta/SHA256SUMS.txt). SHA-256 is `22ff6280ca7031982934cfe8a64b6b5c10cd7b1b2ac02e9aef877c36e9641168`. This replaces the previous manual source ZIP. The manifest, DEX, native code, helper and plugin comparisons passed. Fonts, skins and generated metadata differ. Read the archive instructions before comparing. This establishes neither full firmware reproducibility nor redistribution clearance. Historical firmware bytes are unchanged.

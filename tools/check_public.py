@@ -68,6 +68,12 @@ def main():
                     if unquote(fragment) not in anchors:
                         print(ascii(path), 'missing section', ascii(fragment))
                         errors += 1
+    expected = (b'[submodule "11_rockbox_android/rockbox-y1"]\n'
+                b'\tpath = rockbox\n'
+                b'\turl = https://github.com/SPYCEMAGIC/rockbox-y1.git\n')
+    if subprocess.check_output(['git','show',':.gitmodules'],cwd=root) != expected:
+        print('Unexpected player checkout configuration')
+        errors += 1
     if not player or player not in (root/'docs/POST_V25.md').read_text():
         print('Review and document the pinned player revision')
         errors += 1

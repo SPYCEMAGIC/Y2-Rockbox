@@ -1,0 +1,2749 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "type": "application",
+      "name": "Rockbox Y2",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c4e4d1b333f5300f2cdae9bea1ee438674c73eb4effb66f8e21a9d153d0c6dc2"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "file",
+      "name": "AndroidManifest.xml",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "97edf6cba6ef18dab3bfdc8fbfd0f3887b68ecce80e35c1bcc413993fe0f8718"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "classes.dex",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "419c96ee370c7b72007210917d08e7767d5d7672e5179210437f2b99014e0254"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/liba52.so",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "85ff86ec5739cd923e1dbce6e6074a415d5953d5538feb3fabf101a54c9814b9"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/liba52_rm.so",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "4a460252025c5904d721d1ce8b0abebe9b5604dc9489a3d7c0474287e24b0253"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libaac.so",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "374a02c51fd10bf4c9aaf8805a4baa9bd53c4abf60b1ebaa69204e0ba809e102"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libaac_bsf.so",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "eb36cde1944fb5ee21e6650ae44c11fc201c940c7c3c05a16be2c0453a5ceadd"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libadx.so",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ea6c8fa596aa1eb18960e45eaef46ba797c208b40102573772a8e4d1ef90cf3d"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libaiff.so",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "6c04a4edf0a5f8d8d7150125ed4befb70069e92b3d4b4e5401d18b4c845254bd"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libalac.so",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "0061d9a5b663adccccd39d45259ac0ff2cc7bff25d7a3484e43e49d13d5d77ef"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libape.so",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1e567889349577476a0f77d006f3f0352e327dbfa3d25e00efe3ba59d4545eb0"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libasap.so",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e61b3b1d1a1f1cfa42af233f260b309672be08c37f81c5c604821ff6bd5754fe"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libatrac3_oma.so",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9e84578182f0ab3a71ef8d2211a016c6ac4a7e99f94d9bf86646eacef4c52b2b"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libatrac3_rm.so",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "81ff9a71d3a1f2dd85f52569f6f18e2f6edc6c1948fd5b08d77ef5f199f4ba39"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libau.so",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "23276445595ed9e419a181b2b932a7e31cc0df5e5782c657b1832887b9db3bbc"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libay.so",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ee8b724a3062c7521a9cdd3d21394940e0ba8d4fd4dea0d1373f7cc083d2d0c6"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libcook.so",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b28f372509b817796609750c8b64f1561084f57d866b8b9827744d5a0d88be01"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libflac.so",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b5893b7b5ea62b7acc111bf0ebe211f067a821c05f8955da5f54f10aa23c3e3f"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libgbs.so",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "754560c4160dc22df591591363250c6de5861bcb28e12f9387171a203ed9e6a9"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libhes.so",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "fc9201b89845a82e0b77c711eba26a40632584a2062d1e89e6ba5b49b2fcaf52"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libkss.so",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c7384021e5a618e06c947b14b91fa3d4b5e4bfdb72bcafe41d6dd1a2a41ed06a"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/.nomedia",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/backdrops/MacClassic480-Dark.bmp",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "19f6e54062ad6326583211c89d907f872f6cd51e905672f44021c754501fdd56"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/backdrops/MacClassic480.bmp",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "06869133b1e762424fa055597295ff2932f974e80ac8ddc35645d5a1cb58aa37"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/bookmark.ignore",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/codepages/932.cp",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "973519eaca695cbd4aa5871ad4d18353b1e282b93549acb0ffeb01fb74d94052"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/codepages/936.cp",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "450119bd1b3cfd32622ac23972c15aacc0755ddce4a29e73762d2418ed39831a"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/codepages/949.cp",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d85976e30af82d5221082788f7364ffeb7d43bae7f7112264976be20031fed73"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/codepages/950.cp",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "73f320e2b6844f9ddcafa9f4d690beabbee38e499ad81733d3f90cdb742e7a7f"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/codepages/iso.cp",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "57332e01aebc402fc3db2ae1622c9612486aac595f65d649c53e3b788555b20a"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/database.ignore",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/docs/COPYING.txt",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a45932c79317d15116eadbf1c9c6fc59117ec3c4621db3a876066defa723963b"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/docs/LICENSES.txt",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "150f8548fdafcdeef6679cc20f432cfd29cda053c7f8131f00991646f643826d"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/docs/Y2-ASSETS.txt",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "757cffe42d1dcc917e484ed2e65f4a08ca631c6bdb138799390296b59ffb41de"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/docs/sample.colours",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8a11dd5fb67146259016895ad7963e2be37d59bb04bde47864077d0352c164f5"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/docs/sample.icons",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c8abd3532a6204fe55d6f992110d9c1d432c9b55a9d421d12c5d547412037d2c"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/fonts/24-Terminus-Bold.fnt",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a1d4626607462ec8078a28ee3549a84d9ecc7b8c5a53b7aa43325d23f593ed15"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/fonts/COPYING-fonts.txt",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e199522b69bf47bea8c92bad4002462180aa1f10e159433ee672d2c8d6faabcb"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/langs/InvalidVoice_english.talk",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5956107cdb69c6d8287a3c4ccd03969a51abaa1fa76cad9f3b5f86bdcf2fdf18"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/langs/afrikaans.lng",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "53eabde1eafb29409fee863358624e22c20cd98f35fb3588bafe1bedf5affb84"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/langs/arabic.lng",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "138586975fd0a401e54279220d849a40a11e49e4bd25a430d894d17a54017b73"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/langs/basque.lng",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "815e0bf6db329d3dd9b27806b4dd45b0661484396dddad7c6bda8b4c665b7512"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/langs/bulgarian.lng",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "258176fad2da5a184c442d86e7c9661f2d1f38b726931d3176d290269a7efe9d"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/langs/catala.lng",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f454ee9c065d769fffb34caf1af58061b128738a027d44ccf56089eaab7544bd"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/langs/chinese-simp.lng",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7e862bd8ef58e3d1fd0e0a1ce2a7b804b8ef1d3bc7f73079bd6c2cba1b5a8ec2"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/langs/chinese-trad.lng",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9e58ed67d54f0a8b646bdce603c796a6025940a15fa298ac8759061a31c3ae07"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/langs/czech.lng",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c411cf6a5b9cdbffd1a280aa81afd06cbb2af1571f30f92afb366ed1a625b920"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/langs/dansk.lng",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "30293007a33fd0ae9926d025e65d39d03c19812fe265d8c7085aebe836e55c15"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/langs/deutsch.lng",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f3afb5ebaceda9347a8f4ac60909f401ac06a2ed10144741f7fa5054e05de1d6"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/langs/eesti.lng",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c538382cf2519ff19075f08419a2f24068acf08bfabce6d214af4450295662d3"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/langs/english-us.lng",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "761c7a94709cd9f46683c099218292c53745a217c69a3f9a483444d86c630e4b"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/langs/english.lng",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "159a80307e74808869b1749395ab07fba29d9231fac8aca372c915458fcb02ee"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/langs/espanol.lng",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "56ff3e3a51c3c9d198b882e4bfe88b2941ac5fccb57ef2c7c28d5c677d6f7313"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/langs/esperanto.lng",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ac4a7f1bafd1c51f477f4c608a17e3ce0a22eaade181bb70acddc95d28a19579"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/langs/finnish.lng",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "0a048ec2a955cb1ed9dd0f96e6f256490d42a19079b16f2f827686925bc74e8e"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/langs/francais.lng",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b395f36f8e072d38dbc98702d246c76ba5959dae14d84233a3692693dbba8705"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/langs/galego.lng",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "64dfb21b2d9e4ab2b0f20abf11575ce789d095dfb7d24069bcd4b9914d6709be"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/langs/greek.lng",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3af52b79cc8d262500b2c95a18fe6b287616053b1036d3d9be8e9356fcccb584"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/langs/hebrew.lng",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "99106a7cbf20a59c23d5aa3baed407230fb8951a99c97f90920b3dcdd66283a6"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/langs/hindi.lng",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ca543887237d9e7490cf7239f1e226098122ce5bc976d7e332a27db532fb2dc0"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/langs/hrvatski.lng",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "0ef6cedf705632e84fd86b98ba254aab23eb65be28567cc32a161fec88905b9f"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/langs/islenska.lng",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "043899f9b0df99cf111fd995be9f456cb9ea180bbb8d1ed497ca9e0f97e4c4c6"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/langs/italiano.lng",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d156047909b5492ec8b52554199178565e116ede2f3c6b117336164798a78d28"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/langs/japanese.lng",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "32816fcd62ad106488082a9ebbd1c2e8d8ae6dfc7bcfd1887cbd129e5e88a2fa"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/langs/korean.lng",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "21ec1bfe9592fac401cb0eee8c2577f289dc352c9ca08db4c18d282f93aad0f3"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/langs/latviesu.lng",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "51682f632db50ad16d9a2e7af33fefa5910ebf492a4ba37f9b4558518d4d51e2"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/langs/lietuviu.lng",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d76c6d6e36ba6fb149b02650c82badf3f0c3f75927e5b76993959098b6d27163"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/langs/magyar.lng",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d35f0a75260c2fc207fce643b5e3a1408503a07d354af7c1bd89f24260c4d273"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/langs/moldoveneste.lng",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "2e4a47c49907a5ceed26a1c2c53e88148bd15f664ad2f2e40135cf5f1c14b869"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/langs/nederlands.lng",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "0e458fcc97530b98d69dd29d91a6fc6872558cf62f320acdc673effa09fe60f6"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/langs/norsk-nynorsk.lng",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "4049cabfdd989f7f552520d8fef7f85aafd0bc952fad3f92bc801c9b43273eb8"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/langs/norsk.lng",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "df59097b3fd152eb51b894a2442c6a7e70f6e3c62798977758ce165b4f425a84"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/langs/polski.lng",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f7cf627a5071b52a0ce31d9fa7e0735bb6729f8607aad6e816cc8bf998ba5369"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/langs/portugues-brasileiro.lng",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b199f9a9035c7cce8416ebb92890c1552c02db18bdf73d75b032e01d12efe197"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/langs/portugues.lng",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "27c667ab3b89065dd893f13ccc6712b7b47fab43f564060795018b91614e2418"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/langs/romaneste.lng",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "379407d0e290cb42bc00b9b8f09480edfe9dfe0d8b62918d657aa9a6c811d292"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/langs/russian.lng",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "104ea75d18b92ca217b212c52a9ed2c2f7c8947cba98eef9d01277a021d53fd4"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/langs/slovak.lng",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "381dff17dbaccb84ee624a41ffec5851dd818786cbcaa471c22b5fab0a734cdf"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/langs/slovenscina.lng",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "beb31565e3e3098465b7bc402921dd2cb10a3d872069e37f05da5720e8a359cd"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/langs/srpski.lng",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a1b86c10682d0eb4a07306d93d8a94d534a443831db9ccf26e6af3fda92b4122"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/langs/svenska.lng",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "88d5b2d1597ae7cd08255659c2855a6d17d1e88bdcc0cf2c429802c9e4e79f56"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/langs/tagalog.lng",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a6552fd07ebc80102bfa475a76fc53514ec717f9015e91e910804eaa242c677b"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/langs/thai.lng",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b351135c25a44ef9943bd216170be7bfa9592b9490c5ac7eaa06f970a413662e"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/langs/turkce.lng",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d4f8c73a519c17e016f4c27c9946ae0f92852cc165ff537d33bfaba947d1c938"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/langs/ukrainian.lng",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "603dc55b9163bc29a94b2c36a52ce85dca9f59a6f5c049ea3e106c894d2fa177"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/langs/vlaams.lng",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9f5ae2efbc2c11a171738229c3e4f965a69079231034a2c34ef7bead7d1230a7"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/langs/voicestrings.zip",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5d3b903b095cb7af17aedbb029ed98631c0799ca718ab78f0cd7a1b0af912b22"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/langs/wallisertitsch.lng",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "916bf12a6efe23b706a2ccede76c742ef3563cf34b356a3ad5b98385c6aa96a1"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/langs/walon.lng",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f2f6d04a37c79aaf208b033af4c5d48a0b3544c30863f4ebe085042f161af768"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rockbox-info.txt",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "fdeac7e1ae8b24b24a716ddf90fd276611dfaa05b40ed943843a8ebf39bc72c1"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/apps/db_commit.rock",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7b6a717e4cf88b416baf960eddffefb2272f2c25a13e6e3afe3c2c7cf9162dd3"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/apps/disktidy.config",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "36f052dc4fc24f64be12be04fcc85e7ccae9ad429d928a981cb95bd15d4e04b5"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/apps/random_folder_advance_config.rock",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "90f5d94664451ff3b88972fae741e3b604f275ae5253caa20a39547a1b57df10"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/apps/stopwatch.lua",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "aee156a3c9346bacf5bb47b3c90ee4c2bf7df088688706245d62ab16817702ba"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/demos/fft.rock",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "dfd25a9956beda4e228023952462b651fae774758cec573ba3f7233999858918"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/demos/lua_scripts/dump_rbsettings.lua",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "04014bc1612cdacea604894185d0f2af3412d6ab06a09a26de4f1ac92672e9d6"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/demos/lua_scripts/fade2sleep.lua",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "cdfc998b55b2fc76f779945235922e8e35b4ac7d1f6ad5b56d2cb08534d75e05"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/demos/lua_scripts/file_browser.lua",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9938e2ece17f07876a36a9ce240f688a87c6b3cb549e63781318ce29ec992bd2"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/demos/lua_scripts/fileview.lua",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "df23c30cc74ecd121ae67c372ba0db3f2adb9a8c9cc4228ad1a18c8920892af2"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/demos/lua_scripts/lua_scripts.lua",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "6cb55aa15da744dad52eef840bab403a22a3c6c94bc69d52e419ec4ba6e4e161"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/demos/lua_scripts/memchk.lua",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "0fa9b6945f2d07f7263f36e6b91bd48cdc134e38df65bb520296021295d82b56"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/demos/lua_scripts/playback.lua",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7477e1671973eeaecff630bacaac541949d9d318023741f33ee211a619b2c65f"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/demos/lua_scripts/print_buttons.lua",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7ed6b680865f217aaaa8ed94ea6e9278d162b2baaa142db952b0c0da6c503d30"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/demos/lua_scripts/print_lua_func.lua",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "be6ce04e97543b25319d0b37aa654d7ff827e8863e6561a7ac5ae10fec1eb553"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/demos/lua_scripts/random_playlist.lua",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "11c20f303d501a5a2eef293ec2cec26d3218b2a70beab2e81b86dfec664c7efc"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/demos/lua_scripts/return2WPS.lua",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "738932df30959ad61ed477668f65ffa395f7eaeefe713c0a90e62e04f2f07b27"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/demos/lua_scripts/rlimg.lua",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "655e44181e7f2241d5b0ad91865c136882d6aeb5ae9261c4dd3df16aa2285131"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/demos/lua_scripts/splashscroller.lua",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c59535017b397fb5c9464dadf9ac522698f1affcc7ff661b8fc90f7456af8051"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/demos/lua_scripts/stars.lua",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1ee85eabc79a9b57e62548b90a208d9030aac01ed2e2a55852ecc80cec412930"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/demos/lua_scripts/submenu_demo.lua",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "93e1d315f54e1c11197a698256a9e19864f4b6def880df915b63772fce398c4a"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/demos/lua_scripts/tagnav.lua",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "dca116e5ab9021ee679b9269b691bc89736b69dc4019289de286a01e75f46a2d"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/demos/lua_scripts/track_metadata.lua",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "900387dead24d285c40fcab6cfc01781da2b9deef2b47646c73da6c2e8eea6c4"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/demos/pictureflow.rock",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "853326bf7cec4da17a6bec1fd1019336c5254c968f7b94b624b777d8a6d9d3ba"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/demos/pictureflow_emptyslide.bmp",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b7fe4948c4edc3094150580c705b90f90ef6d6007c6a93283a8b947b8d76197c"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/demos/pictureflow_splash.bmp",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "92c9696b723191699f2341935a26bbd6c745014414fdc17825963d79922198d9"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/games/.picross/picross_default.picross",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "bf3b787f0894f5aec8a164f554ea0505491d74a24d92b20903759f19b9e7cce2"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/games/.picross/rb.picross",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "293ff88f3877740984369794064c1a245c1c027f82e269ecae1a61e54fb45b87"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/games/boomshine.lua",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "07b4e284bdcfef6bfd7b515cbc9ed65e25e300b3432d01f9038f710e9fa02141"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/games/chopper.rock",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b77fa3a06f5ee46201008eeb40ba93fd4c5c3a6e1a6165abb327a82f01cfb00b"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/games/clix.rock",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "2d01fd8b4747a2f83ab178e4870417739a1772b5d3f5095fadd164e0c06abfa4"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/games/reversi.rock",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "cc6b6e78df71beb056f7580432b2be332cef331c15bd9b0f9833c4fc97c5a411"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/games/snake2.levels",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "509ac54f074f0b0320f052b8b2f1f4c890fb5c7a9d324fcf7ce8438683761026"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/games/sokoban.levels",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "cef893790d20461821fa5c859ed909f628bfc9971e5173c16d1c714c9401df4e"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/viewers/credits.rock",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5cad7aa1edbee686831bea15445f5f76ddae212a36f758d82f225c24d5a6349e"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/viewers/db_folder_select.rock",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9759854327956d8f70bb91948d1044b8460b7b698236795b964b41388bd3ce8d"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/viewers/lua.rock",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ca68d295427fa568645a1ac042534005754cc7c8f886279ecbce0b38a8fc1ab4"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/viewers/lua/actions.lua",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "4571b8cbb8c444156bd0ed0e156383398452e25875cd1052b84a4ce2a3510bef"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/viewers/lua/audio.lua",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "66bfdb659d1be3102a43678b29845643842acf51ae4e32e1bd15c67eec44b036"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/viewers/lua/blit.lua",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "08145fce2aad9fe46e7703f5b16d6d3141d4ca5ebc7fefbdcf96a4c2a3af80b6"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/viewers/lua/buttons.lua",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "533d0e47c11ea3f29e767b21ddd381ffd6fefc533903fedc7e48ca09e51c0d0a"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/viewers/lua/color.lua",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "0f1982e58722d9e18cf1985a7f9fefc2fe2f07fb398f4ec812d72ea406249a02"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/viewers/lua/create_kbd_layout.lua",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "426c4645025ee0f6b23c9f8a84a151345d00fc51a7a4817960e71e31f7e4a7df"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/viewers/lua/dbgettags.lua",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c1a01a65b6713400ba9a53de21b9303d28ab431c402f25c8f64bddd282238b86"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/viewers/lua/draw.lua",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "627981602dfc72dd16e85fe50ef2523a1f538a15d394dba517e33faba0d5d831"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/viewers/lua/draw_floodfill.lua",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f4c992dfbcd74e3e743df593dc98e658277e5974b740667f5d7d9293e6614d65"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/viewers/lua/draw_num.lua",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "cb922c83f66f72ebd3004511d000b3ae64747cbc047b848d907140d11442b3c0"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/viewers/lua/draw_poly.lua",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c86b2700e01fc22ee1f493474daf518027b392afdaedab1aa9940b9822294719"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/viewers/lua/draw_text.lua",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5a2b3448261ee3f2bafc242a3451345fa87147541208c5fc334ee1145edf8e8e"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/viewers/lua/filebrowse.lua",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "525ebb35df44f90c92e2b337932237623836121f01e4ebfdd9266fc9445f75f4"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/viewers/lua/files.lua",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7be10d33605d4acc26b2866854b5efdf01545554c55d27bd8043c15ca889e863"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/viewers/lua/fileviewers.lua",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "cc805e95a5b715280a6a486433606a5bda57a0b98f0d1ada260d2ba34dbbbad7"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/viewers/lua/image.lua",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "86079d0e1090201910f2c0076ca7db34dbfaf6d98612bc3069cb5ec52302d563"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/viewers/lua/image_save.lua",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3ddf41ca4ee640d245c75487c0d721bdd9eb1ed60843242660de257c47f795b8"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/viewers/lua/lcd.lua",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a72936aef4d3c7cb3c4f21dccb8278db76cf655f441153c06fc477aa15af9e39"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/viewers/lua/math_ex.lua",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3c803b0c258f715394f58daa3f98a35cbcdde45da362ea7739348bd5809d4cf4"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/viewers/lua/menubuttons.lua",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a336bb01028c984dac5373ac059f71d326be94bd83e3fdf4c1ad65e23bd6e918"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/viewers/lua/menucoresettings.lua",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "682d95cb37dbdba312bee58510c1ccfe0e1f31075d63b4009b2e856b317b8977"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/viewers/lua/pcm.lua",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "88a785f7505376c39447e3c8beb070fcd2d617663cb1a3da30db22b6957b5798"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/viewers/lua/playlist.lua",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c1a6987ef338ce2043904ab3024dfa1b196c744563f4abdf500de9b2cb44ace8"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/viewers/lua/poly_points.lua",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e856cbc3af6b761820b31009c1c86874828c5b10068490f2da8ab7ee78700e3b"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/viewers/lua/print.lua",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e0c078a26829610e6d330747b5acb16116969016cb90672b555519f00918d74f"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/viewers/lua/printmenus.lua",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "33ed5d9fabeefeb33b34e2e92f93b512043b546627dcf77ad821aa952e690b5d"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/viewers/lua/printsubmenu.lua",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d2d4f147de3941fd4d2e2db7b60056066938e5857bac09d7fc2bc30c63faedfe"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/viewers/lua/printtable.lua",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5de65561fa37d47461cbf34a8680b959e304778ab2d93e83ccaf0ed0d91f1aec"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/viewers/lua/rb_defines.lua",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8257068076f37bdfb7e17a74890009394b3951bd97d21e2cd637c6b783cbd1d3"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/viewers/lua/rbcompat.lua",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "cad2eda82d5c4295147c50fd57cb6321fdd2afbfdc1ed5e8e138f9f2d93631b7"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/viewers/lua/rbsettings.lua",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "19609f86e89913272d6ecec768d2ecb44ae0c1a237541c0b625963c77182922c"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/viewers/lua/settings.lua",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "56191f8256d098ec736d780620ab2b26f80b8be893517ee87138b26038e4a244"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/viewers/lua/sound.lua",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "73656ef9aed4f3bff3a180088bad49988f8e568ddffc380b29e949686b143e20"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/viewers/lua/sound_defines.lua",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7c6cc650052e4a2c063c4493cca2eb736bd2e258b5c2189df7d81e5fef0b7daa"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/viewers/lua/temploader.lua",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "4e44ea1e3aaf833a1b5e1a3518affb1892b0b0a3f1caeef298bcd72897c9f18a"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/viewers/lua/timer.lua",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c6a127ccd5a292a5f04ddbfc791ab49a56303cb6461a691e8bbc6f729560306a"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/viewers/mikmod.rock",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3d1d68c5f24871e519970a14f39222341b08e4e03d3a67b008dc4ae21c90916a"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/viewers/pitch_screen.rock",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "2fa1c24aebe2c6a79b9a9fb0884bee42886f56ab310517716cc3d4c3e9f9c92d"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/viewers/properties.rock",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d0d50a75b8572522720f83f276a06015ae641bdcb35ad2ea57e2f31dcb3ca861"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/viewers/rockbox-fonts.config",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b1cc39048c7326853e56244db4745546d68684802c6cec1284cbb69db28a60a9"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/viewers/search.rock",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7119bb5cfd4403c5437762895a58e3d92c1b00bbe5fb75dae33a6c3e40a5783f"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/viewers/sort.rock",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ceac9c16b0f1e3896ec73d953071f4e6c249770f0afe4caeccb242d4c446ec74"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/viewers/theme_remove.rock",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "4a68e93a884abfa65908f4b11ca5b13580ccc6e89160fc1b82c220a4da0ada7f"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/viewers/vbrfix.rock",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "98f806330bd8577e84441418cbdc27c06f3ea80173d533ae751838ee0b0a123f"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/rocks/viewers/view_text.rock",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "beb9eed2aa9b4f8bd2579e1a04f86ad3a60a839895eab059595b87289f9dbe47"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/tagnavi.config",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "6372414d0a16321478ea7ff561520f63d98770cb893d8410c9828895efce02c0"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/talkclips.ignore",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/themes/MacClassic-Dark.cfg",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f6be3afa907135a13f57838df7012b57b57dff23901b065cf68ea6430320ee73"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/themes/MacClassic.cfg",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c90afa660edff97043e568c988e689da54b0b47ce236612338661411299553c8"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/viewers.config",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "944787f66591c10d58d31832628f04e3539c87a117dc2472c39a1b0816de4a3a"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/wps/MacClassic-Dark.wps",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "263a796915d2e3f326fcf78f955a5907d654c436cc778932a9cf2dc5331de972"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/wps/MacClassic-Dark/battery.bmp",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a52ba2081cf90e2235a6c1cab197e97198c9e6ae6957fb50998868fddea2d8b5"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/wps/MacClassic-Dark/bg-320x240x16_2.bmp",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "bcacd6cac089bf6a29f20ae265447bbab64729ae957db48e529c0207234ff026"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/wps/MacClassic-Dark/codecs.bmp",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b4a333785b16c11bf61e1f66d2806d804dcb661e9753ccd46a1b0a576772f9bc"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/wps/MacClassic-Dark/hdd.bmp",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c4900104ca111e5e39d1de30c4068bd3a140973b103257fb4fe8202d5ab8e0c0"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/wps/MacClassic-Dark/hold.bmp",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5f001964d78483151edfb981bcc81baf9056a574c111cf175d2f3aaca7980c43"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/wps/MacClassic-Dark/playbtns.bmp",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "2245dba9fffe13b93045e42af4a2ae6c746ad32165a404a397e60c700c782e84"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/wps/MacClassic-Dark/progress.bmp",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "686917427d8f82894fd79c360b8188601513ae49c066ac0901d83a23f180bde6"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/wps/MacClassic-Dark/repeat4.bmp",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f0363a3aae7cd015bf4485150d395c906a06519aef61cf5ee63c9a4bdada0296"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/wps/MacClassic-Dark/shuffle2.bmp",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "0925affbb7c01660395d4efe3c91bfbc0eeeacf112bd7438edc3399685a4fc89"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/wps/MacClassic-Dark/volume320.bmp",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ab61d9f9b52e3dc94ed2dc611f9410f1f2d62324a3a2991cef49902a7af45ec9"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/wps/MacClassic.wps",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8a2bcccb6568e52a4375c023554ff1004ca61fb0dfd12e6212930b8239f346ba"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/wps/MacClassic/battery.bmp",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9bb8c400b70cb5f7e2bd0cf7a87e89d1e5c149bf0c80ae90241f6f92f02670a8"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/wps/MacClassic/bg-320x240x16_2.bmp",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b9f57129558c5946009e377cb789023a0d2e55af998e9039d3b33498821c818d"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/wps/MacClassic/codecs.bmp",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b4a333785b16c11bf61e1f66d2806d804dcb661e9753ccd46a1b0a576772f9bc"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/wps/MacClassic/hdd.bmp",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c4900104ca111e5e39d1de30c4068bd3a140973b103257fb4fe8202d5ab8e0c0"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/wps/MacClassic/hold.bmp",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5f001964d78483151edfb981bcc81baf9056a574c111cf175d2f3aaca7980c43"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/wps/MacClassic/playbtns.bmp",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1679eca52e8716b2fcb3f7bc8fb6a1c6dc43fdc0cf1014a8c3e3be46fa97054b"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/wps/MacClassic/progress.bmp",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "72ef37f83d38c3932cfe56254900ff0d1a442a7c17f646976432a6f441241bc6"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/wps/MacClassic/repeat4.bmp",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "078a6b195f68f4abe991257986e4f66c6c5c75da892939df5c5bc6528b623591"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/wps/MacClassic/shuffle2.bmp",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "34586b8e760d28640f12dc34fa00d755bf076dd74f5e41b7d7a7c7f4f54504f8"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/wps/MacClassic/volume320.bmp",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "0cae2f980594cb329c0d7c5a8855480e350171003a23c040cbaabe2035eb83b7"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/wps/classic_statusbar.rsbs",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b93af811f7f3b50903533046e2c5212a21fbc0728577212f8f469a763a0e0723"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/wps/classic_statusbar.sbs",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f9da3b083106b73a39c4bfebdde56f79f56b08bafb00ec832860f9fb5af14841"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/wps/classic_statusbar/access_disk.bmp",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9b46bf21c3e8759178f3e1d82f3d9f127e06e723b74b2cc15294406e85dfb504"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/wps/classic_statusbar/access_flash.bmp",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c4d163d580fe4ee8fe8d23279310b977c3a827e9590abb006a72ddad5b9dc7a9"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/wps/classic_statusbar/batter-y.bmp",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b77765423ac8d47997621bcd9856a8f2f5337f0726d02fb55871fada8a3d49bf"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/wps/classic_statusbar/battery.bmp",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d20acdcece23d4606ce9dd6beda9066d128a39c521ee3c09fa577e935908a0cc"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/wps/classic_statusbar/rec_channels.bmp",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "0b843ca40f55e9361fac78cf5be29af774174f5d1581e09bcf5441d5197cac6a"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/wps/classic_statusbar/rec_encoders.bmp",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "05dcff293bd3e431f7a5a9a93d3fdc16ab48ef19e754db7bc7c4761c7a95d69e"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/wps/classic_statusbar/rec_frequencies.bmp",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "0af1899483490675de1fa8c022071a37bf693425eb58d1bc90ec3bee95df2913"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/wps/classic_statusbar/rec_mpegbitrates.bmp",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "13dc0a77c790bcda3806afdf15cb9eb6db883eb2487ec6451b11545a7f8a6dff"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/wps/classic_statusbar/status.bmp",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a384d4cebfeaf85abad32ed6613f146cdf866c40bcf307acb4a332349985c115"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmisc.so/.rockbox/wps/classic_statusbar/volume.bmp",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b312f9058ce04504c14a9ca9f718133e10f9653a28220657fb6bd337e00b5e11"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmod.so",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "62e15c70fa1cfaa47742a0c48d3509aef0e6ae9a49d5860e1cce875f13891d77"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmpa.so",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "eb2489446723da915e6a8f67339a142f5843fb5ee9169f247b9e940b0fb3ada1"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libmpc.so",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3152c786dfd334600d8a5161b6ded7693030dff3e8add765f3c89e164f5ae107"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libnsf.so",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8d4d53ce9132abc15fe8a2d6998ab43d8eaaeb1cb258a073a36463008efaa831"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libopus.so",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b2825bcbbea29fa7511e1fb2db5a728424b26653b305c4d15157b367f17fce6e"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libraac.so",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "26c4260dca8b42ba53b647e29194e3e93d782be69f61010012dde2caa754123e"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/librockbox.so",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7aef8546ce75f469865719f5ba8c96db0ff62adbe30bf0ba5e945e34076c1d91"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libsgc.so",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9c928d182ee32dc7c1d1bafeff7e122cad464addd8f906828d2a3976cd45dc24"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libshorten.so",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "49faa12c42d750b719a4f5611ab7867871736b14d25f0f2dd66d7032565a3eee"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libsid.so",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "cdeb6d35b57691d28ef0069f82c9a50a7d4ffc5380f6122e555e52ddbd976fbd"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libsmaf.so",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5cf5f166aaba9667fdfe8bb4526d41532c7cda552d62994c05f074cba804c85c"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libspc.so",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f04c220cbf129ce4b0d791957e62564b624918a19d1467bf4cf52ad12112a011"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libspeex.so",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e4dfbb1ca372c734f66c03b7065bab66bf737f1ff50dc233275c521f300175a8"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libtta.so",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "58c6bd2486f07fdb68fb26eba1050e2698a0cb6a655426e1788272477a637fe7"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libvgm.so",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "edefc199dc4c8e14654c7639a670d43ce58bb694a8dd2be52bc6bad339b3cabe"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libvorbis.so",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "294406b3a9864631d3d9f03fd5c5748a597e562119eb9b21304b667d93980623"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libvox.so",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d4fc5a3f40ef885b618a075f6e549488f245f070fb707821d359ca7a68d506d2"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libvtx.so",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e42c71193f60faa4e8b47f82a383bd18cd15c97b39dc7d5b1a153b96ac03003b"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libwav.so",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f0c2172b6fbe8d7f7f40c8afde89b0e21c63a4584e1f34ea8a2704a67278ce65"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libwav64.so",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8508f35bd452630bcde848d589d139aafb824ef5a9ae7e43e69cdf3429874c33"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libwavpack.so",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "740b9c5254751d8b3e2c0960158fd37910a438f8fab71041a208b3a24e2a6e32"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libwma.so",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b5eb15d72146492ce6bbc341defecee5ab06771a48f2baabdda977d350af874f"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "lib/armeabi/libwmapro.so",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "591ed096282e57614dbdfc328c308f0467c7414ef83521dca94e252f840de9b6"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "res/drawable-hdpi/icon.png",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9eb8a38761ccdc90e89b9e7940db7a925d3fb7062e53391c94c498863267065f"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "res/drawable-hdpi/launcher.png",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c17016637c0d7c93da4bd93d70f297a34946e9a44b39c42a550a1af9105da9b2"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "res/drawable-hdpi/notification.png",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "49c3ea91a76750d5dfcebdc65a04aaa7b30c2d287e9b5eafc556f72995d74d39"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "res/drawable-hdpi/notification_small.png",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5007b86d06d8de45a9b991e854c48eec4877edb8c587320a54adfb51f8a0e22e"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "res/drawable-ldpi/icon.png",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ef259ada856f502028a87d2d42976ce7ed67a24b0f690c8110f8b560c68e0c51"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "res/drawable-ldpi/launcher.png",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "6187a06aa5072fcda924cc6fcb4e93934b3bd16df2ec5abb0d82e17dcdd65928"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "res/drawable-ldpi/notification.png",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "4399faf95693d36bbcd052b6d448e9201dddb4ac73619e6e19edf0c92cb4fac6"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "res/drawable-ldpi/notification_small.png",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "bad2d1323787bcd881ff0e7546cf3d4cbe000c45ff571e56ca07643beec2fd6c"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "res/drawable-mdpi/icon.png",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "afbd7829568f1e4d90cd5737d8cc1bf5e79db9d881b2d43717e33a3a48790482"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "res/drawable-mdpi/launcher.png",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "4bc365604918a814c327fa13a14d80825749d28ed68cd62432efcb5844cf7256"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "res/drawable-mdpi/notification.png",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7a8c4b9fd21fa28f48ef13d422cbf544d50c4809b73534062c2fe2e6ea6d0110"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "res/drawable-mdpi/notification_small.png",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "4020308b494a869b2072d4e2760e3cb54776ae890adc8667ff8841fba2bf8d2f"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "res/drawable/appwidget_background.xml",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ba702f050a0f432024e33ba3c3ea7a75f21da9cba9970eccb0949af0e7834f28"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "res/drawable/appwidget_background_normal.9.png",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d7c94822f44a240cb864bf201dfc7802fe77fe0793b3bd2bd8938b2d95a91912"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "res/drawable/appwidget_ff_normal.png",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f08c78bad5aa3311fe8290b6ceaa61f2b784a8bb7bc0aeedf59e17dec21f2de1"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "res/drawable/appwidget_infodisplay_background.xml",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9717c929dce197eda033f586c3e83e81a80714012e95f767fdaa1071084fa7b1"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "res/drawable/appwidget_next.xml",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "42a8af2535983e0c8edf8ced333a12975251006914e75061d17bb2fb654a8997"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "res/drawable/appwidget_pause.xml",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "4a4a7d6eb6d2d8bb57fc51b8c6e4c73218ef9f23edab4b3fcbdbb10e78644eac"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "res/drawable/appwidget_pause_normal.png",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7e6cf349a7ad02ffddaee57f872585e12aa1eebb0aeb5fd986c0d59c12123583"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "res/drawable/appwidget_play.xml",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c2ae2c4fbfa79f84c0987f3c432c749050c2c78f754f3a45fdfcf780dbbda4b2"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "res/drawable/appwidget_play_normal.png",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "521bcc52edfe30aec1085d1dbc5a19dc118aee83e51eefbd1b7e22112b6e0aae"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "res/drawable/appwidget_prev.xml",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "60e205672fd656eb722745151e571d2e274b62d86b90482f0221c3a7aac45216"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "res/drawable/appwidget_rew_normal.png",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "14b156f7c222f980e736cfac91a2e0edcf583208858f96ad2ef1e238231feaef"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "res/drawable/appwidget_selection_clicked.9.png",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "0debce84e690814b939d9233111ccb7ab5d01a525ebbf94a383fbd7699496349"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "res/drawable/appwidget_selection_over.9.png",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "018979f82db5b0dbd588fa2199fde51da6a9c48b457792c105bfca2451656083"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "res/drawable/appwidget_selection_transparent.9.png",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "914e7e1b774707ea3a3c56929e397ac2277699934c3e44e57315bd5a8fbe9ce7"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "res/drawable/appwidget_stop.xml",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "516fdf275813891e5e3a50220b72371ba0f74a317ec8dc556a36ed55653c7a19"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "res/drawable/appwidget_stop_normal.png",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "34a3994ca92ab25cd6b235fffbb627e91b91768e50de1322927f245278d81a16"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "res/drawable/nowplaying.png",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8cccdad89e3dacfb06aaa6c953fd2402d7e92c5be9b186e1b6705aa317cf5989"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "res/drawable/rockbox.png",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b538833cc0e82f9e5b0e6c36ee91cb6b12e53c5d701b60ef24b61dbb5fa7d224"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "res/layout/appwidget_2x2.xml",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3587a99d796ba20afb4efeade8347c658c3e296e1c9ab211d68c1173a1647e43"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "res/layout/appwidget_3x3.xml",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a441fd04cf31fcbf02c1469cb307b017cf025e0294aee574b65addffcf2afa9c"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "res/layout/appwidget_4x1.xml",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "acc52fc090f8cfad42a0972bdb3982b5e9b1eb5898a5167fe7a469903a852931"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "res/layout/appwidget_configure.xml",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "aa2d927e0eadf15d9067c199dda8af59568965837ea9492a8425ecc1d55d724e"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "res/layout/keyboardinput.xml",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "374a3a287d374984a240e6d923d27071dbec10416cf5d3ec721f12edef66ce82"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "res/layout/main.xml",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "31472c9cff6f7f5f797e385e73803ccfc99e4e9878c88308cd47bfe45988bc2e"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "res/layout/statusbar.xml",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c7a36cf5cb6fab04e3f1f0d3bc7c204e706f2d2667db0a4d99e8a5fa277be81d"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "res/xml/appwidget_provider_2x2.xml",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "cc4e8b37ea2712ba7920324a8f001243075b9c73206f61ebf03ad72634df504a"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "res/xml/appwidget_provider_3x3.xml",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "af13181bd3114cb3a0dde8256ac82073b2a7c447ffc6588fbecd9f9eeb739304"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "res/xml/appwidget_provider_4x1.xml",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "464d2107d42ce47e7973175f00c275268a0b6256f5b6491a88cefe8772604c67"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "resources.arsc",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "85f7b3a9e1951d57893e8bec15d31d34e6198e46558b89f4e16d7ca8a4c3a893"
+        }
+      ]
+    }
+  ]
+}

@@ -6,6 +6,8 @@ Rockbox runs on the Y2’s Android firmware alongside the original Stock player.
 
 > **V2.6 is in development. Firmware distribution is on hold.** The historical [V2.5 beta](docs/releases.md) erases internal data. Avoid mirrored Beta V2 portable installers. They can leave an erased player unable to boot.
 
+[Open source readiness](docs/open-source-roadmap.md) · [First contribution](docs/development/README.md) · [Governance](GOVERNANCE.md) · [Rights register](THIRD_PARTY_NOTICES.md)
+
 ## Source tree
 
 | Directory | Contents |

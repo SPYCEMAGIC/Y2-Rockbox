@@ -1,0 +1,219 @@
+[
+  {
+    "tag": "v0.2.5-beta",
+    "file": "INSTALL-GUIDE.md",
+    "sha256": "2c88f53fc05df1aeef44988663615cd81fd1b826fd4c078d429b3d05beb0af01",
+    "category": "documentation",
+    "status": "hold"
+  },
+  {
+    "tag": "v0.2.5-beta",
+    "file": "LICENSE.txt",
+    "sha256": "a45932c79317d15116eadbf1c9c6fc59117ec3c4621db3a876066defa723963b",
+    "category": "documentation",
+    "status": "hold"
+  },
+  {
+    "tag": "v0.2.5-beta",
+    "file": "NOTICE.txt",
+    "sha256": "861a71c8772cd2ac4bce627b1028d8fcb00935f8617619c240d7a25794d649ed",
+    "category": "documentation",
+    "status": "hold"
+  },
+  {
+    "tag": "v0.2.5-beta",
+    "file": "README-FIRST.md",
+    "sha256": "ddc00a6ac668ad8a1adca67f4b9ff7dd5311744c5e847d106c51b7ad97af9dcb",
+    "category": "documentation",
+    "status": "hold"
+  },
+  {
+    "tag": "v0.2.5-beta",
+    "file": "RELEASE-NOTES.md",
+    "sha256": "64d3b49c352fc245e460f9febf4f56ddc11dc88fdd973803afd158a7c9464f6e",
+    "category": "documentation",
+    "status": "hold"
+  },
+  {
+    "tag": "v0.2.5-beta",
+    "file": "rockbox-y2-v2.5-release-square.png",
+    "sha256": "76071063aea6247fb067b3d3bcfd6bef0be5375f32b10058417e7af540ccd093",
+    "category": "art",
+    "status": "hold"
+  },
+  {
+    "tag": "v0.2.5-beta",
+    "file": "rom_y2.zip",
+    "sha256": "bbdd139a9a52f90570ef04dec4aeb143a361a1d28a90f7be6d37d44c554bee9a",
+    "category": "firmware",
+    "status": "hold"
+  },
+  {
+    "tag": "v0.2.5-beta",
+    "file": "SHA256SUMS.txt",
+    "sha256": "f1dd3cb16d63def1e0a5263a4cb2a4e5c7df7810b20f7bbf2a12c6d5a2ed9ddf",
+    "category": "documentation",
+    "status": "hold"
+  },
+  {
+    "tag": "v0.2.5-beta",
+    "file": "Y2-Rockbox-V2.5-Source-r07.zip",
+    "sha256": "8f188575c5f0813d9a4c9439367db3a21752b1164266b15ef7bcb50552e6abee",
+    "category": "source",
+    "status": "hold"
+  },
+  {
+    "tag": "v0.2.0-beta",
+    "file": "INSTALL-GUIDE.md",
+    "sha256": "bd6602b6335ab9e69c8a47d38cc2738782c4b8b1d893918cf4d00addb4596bb4",
+    "category": "documentation",
+    "status": "hold"
+  },
+  {
+    "tag": "v0.2.0-beta",
+    "file": "LICENSE.txt",
+    "sha256": "a45932c79317d15116eadbf1c9c6fc59117ec3c4621db3a876066defa723963b",
+    "category": "documentation",
+    "status": "hold"
+  },
+  {
+    "tag": "v0.2.0-beta",
+    "file": "NOTICE.txt",
+    "sha256": "861a71c8772cd2ac4bce627b1028d8fcb00935f8617619c240d7a25794d649ed",
+    "category": "documentation",
+    "status": "hold"
+  },
+  {
+    "tag": "v0.2.0-beta",
+    "file": "README-FIRST.txt",
+    "sha256": "e47474ca3e9d0ba12e6941784cf90f129b20e67a633066561faec89344e012da",
+    "category": "documentation",
+    "status": "hold"
+  },
+  {
+    "tag": "v0.2.0-beta",
+    "file": "RELEASE-NOTES.md",
+    "sha256": "f37c44c0934f045209f14cd545fcbccd9af57fabffb5de60ca119f1e5f39408f",
+    "category": "documentation",
+    "status": "hold"
+  },
+  {
+    "tag": "v0.2.0-beta",
+    "file": "rockbox-y2-beta-v2-release-portrait.png",
+    "sha256": "62ab407d99f0695170e63e550e813cb627d6b960ed5f27f23cf0261b707b8582",
+    "category": "art",
+    "status": "hold"
+  },
+  {
+    "tag": "v0.2.0-beta",
+    "file": "rockbox-y2-beta-v2-release-square.png",
+    "sha256": "0f879de614696b9fc67203e8118e77ef1b60e11fd0180704d9263a3f0acd7b11",
+    "category": "art",
+    "status": "hold"
+  },
+  {
+    "tag": "v0.2.0-beta",
+    "file": "SHA256SUMS.txt",
+    "sha256": "70e95f4f17b64e3b1774864891692a6b2c87704ba8720695689b83027a849fe2",
+    "category": "documentation",
+    "status": "hold"
+  },
+  {
+    "tag": "v0.2.0-beta",
+    "file": "UPDATE-ONLY-MANIFEST.json",
+    "sha256": "adf4d1ea587cf68945fc9c8de250c8c6b10864726449e08519dc0524daea1532",
+    "category": "documentation",
+    "status": "hold"
+  },
+  {
+    "tag": "v0.2.0-beta",
+    "file": "UPDATER-FORMATS.md",
+    "sha256": "12828ec303a7456504c3700205f998ec534e21954e00a84273e55cfc0446d96c",
+    "category": "documentation",
+    "status": "hold"
+  },
+  {
+    "tag": "v0.2.0-beta",
+    "file": "Y2-Rockbox-Beta-v0.2.0-Source-r04.zip",
+    "sha256": "22ff6280ca7031982934cfe8a64b6b5c10cd7b1b2ac02e9aef877c36e9641168",
+    "category": "source",
+    "status": "hold"
+  },
+  {
+    "tag": "v0.2.0-beta",
+    "file": "Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip",
+    "sha256": "409ddb4d2d18111fb8c3ab619f10f04b916b6b2a3fc04d1d38011324563f326a",
+    "category": "firmware",
+    "status": "hold"
+  },
+  {
+    "tag": "v0.2.0-beta",
+    "file": "Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY.zip",
+    "sha256": "409ddb4d2d18111fb8c3ab619f10f04b916b6b2a3fc04d1d38011324563f326a",
+    "category": "installer",
+    "status": "hold"
+  },
+  {
+    "tag": "v0.1.0-beta",
+    "file": "InnioasisUpdater_Setup_1.1.2.exe",
+    "sha256": "7fa6ff6677b74e7a1d4068fa309dbe5128ab37764c46de930215471d7418c46f",
+    "category": "installer",
+    "status": "hold"
+  },
+  {
+    "tag": "v0.1.0-beta",
+    "file": "LICENSE.txt",
+    "sha256": "ab09dd9a306bd5915c83eca11f0c9765923ae5001a6e12cd382557640ab91411",
+    "category": "documentation",
+    "status": "hold"
+  },
+  {
+    "tag": "v0.1.0-beta",
+    "file": "NOTICE.txt",
+    "sha256": "861a71c8772cd2ac4bce627b1028d8fcb00935f8617619c240d7a25794d649ed",
+    "category": "documentation",
+    "status": "hold"
+  },
+  {
+    "tag": "v0.1.0-beta",
+    "file": "README-FIRST.txt",
+    "sha256": "eb92565da6ee1ec8afa1db10d90cdcae735d0e0a874b54b6cac1568975003a83",
+    "category": "documentation",
+    "status": "hold"
+  },
+  {
+    "tag": "v0.1.0-beta",
+    "file": "rom_y2.zip",
+    "sha256": "40636d86943f6f0a1461b6d8c9285a1a50252253447b3dc7d11743533a88e4de",
+    "category": "firmware",
+    "status": "hold"
+  },
+  {
+    "tag": "v0.1.0-beta",
+    "file": "SHA256SUMS.txt",
+    "sha256": "6470bb67012eb17c09673e5a5ec8a59e125719b7a209d56570e863558832de68",
+    "category": "documentation",
+    "status": "hold"
+  },
+  {
+    "tag": "v0.1.0-beta",
+    "file": "Y2-Rockbox-Beta-v0.1.0-Guide.pdf",
+    "sha256": "994490cc957b6164962ce1ea7f69104f8e69f6f3666bc3a80df979e9746538b0",
+    "category": "documentation",
+    "status": "hold"
+  },
+  {
+    "tag": "v0.1.0-beta",
+    "file": "Y2-Rockbox-Beta-v0.1.0-Source.zip",
+    "sha256": "16a940cd4a414fe4ecd4e34de1d18d56de5e7dfb8dc6189fcf246a645a42d64e",
+    "category": "source",
+    "status": "hold"
+  },
+  {
+    "tag": "v0.1.0-beta",
+    "file": "Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater.zip",
+    "sha256": "40636d86943f6f0a1461b6d8c9285a1a50252253447b3dc7d11743533a88e4de",
+    "category": "installer",
+    "status": "hold"
+  }
+]
