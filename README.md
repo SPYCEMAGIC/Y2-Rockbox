@@ -4,7 +4,7 @@
 
 [Start creating](00_project_docs/CREATOR_GUIDE.md) · [Get support](00_project_docs/Y2_SUPPORT.md) · [Contribute](CONTRIBUTING.md) · [Changes](CHANGELOG.md) · [Security](SECURITY.md)
 
-**Three release blockers** — [FM reception #20](https://github.com/SPYCEMAGIC/Y2-Rockbox/issues/20), [SPYCE motion #21](https://github.com/SPYCEMAGIC/Y2-Rockbox/issues/21) and [brightness stability #22](https://github.com/SPYCEMAGIC/Y2-Rockbox/issues/22). [Post-V2.5 engineering notes and offline examples](00_project_docs/POST_V25.md) cover what has been tried, what remains unresolved and how to help. V2.6 is the proposed target.
+**Three release blockers** — [FM reception #20](https://github.com/SPYCEMAGIC/Y2-Rockbox/issues/20), [SPYCE motion #21](https://github.com/SPYCEMAGIC/Y2-Rockbox/issues/21) and [brightness stability #22](https://github.com/SPYCEMAGIC/Y2-Rockbox/issues/22). [Post-V2.5 engineering notes and offline examples](00_project_docs/POST_V25.md) cover what has been tried, what remains unresolved and how to help. The [V2.6 roadmap](00_project_docs/Y2_ROADMAP.md) sets the requirements for the next firmware.
 
 > **V2.5 erases internal data.** Back up music, playlists, settings and the hidden `.rockbox` folder to a separate computer. Check that the backup opens before you proceed. Stop if you cannot identify your player, package, installer or recovery route.
 

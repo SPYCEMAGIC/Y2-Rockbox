@@ -8,15 +8,31 @@
 
 Work in parallel on [FM reception #20](https://github.com/SPYCEMAGIC/Y2-Rockbox/issues/20), [SPYCE motion #21](https://github.com/SPYCEMAGIC/Y2-Rockbox/issues/21) and [brightness stability #22](https://github.com/SPYCEMAGIC/Y2-Rockbox/issues/22). [Engineering notes and contribution examples](POST_V25.md) cover all three. Each needs evidence on the same candidate. The sequence below describes qualification dependencies.
 
+## Decision and current evidence
+
+Target **V2.6** for the next integrated firmware. Keep V2.5 as the historical beta. Reserve `v0.2.6` until all steps pass on one identified build and SPYCEMAGIC approves distribution. Player and receiver numbers identify individual Android apps. A passing app build alone cannot qualify the firmware.
+
+Two clean builds of [player 152](https://github.com/SPYCEMAGIC/rockbox-y1/tree/10443aa30c1c86208e2a3def7911718223705166) in one pinned environment produced the same unsigned APK SHA-256, `56d49b745ced39846780122c0251482e089cae7c5c63518ecfe74bf8fc6c9784`. The [archive metadata guidance](https://reproducible-builds.org/docs/archives/) explains why order and timestamps matter. An independent toolchain rebuild remains open.
+
 ## Qualification sequence
 
-| Order | Work | Evidence required before moving on |
-|---|---|---|
-| 1 | Establish one reproducible player revision | Pin source, resource licences, toolchain and input digests. Build twice from clean environments and account for every differing byte. Keep signing separate. |
-| 2 | Protect libraries and listening position | Verify a clean scan without a card, a large library, interrupted writes, low space, card removal and USB handoff on the player. Reopen and check metadata, bookmarks and resume. |
-| 3 | Verify playback and controls | Exercise pitch, chapter navigation, file fallback, wheel, Bluetooth, clock, sleep, wake, USB return and custom themes. Test clean installs and existing preferences. |
-| 4 | Validate boot and radio independently | Check both players, Boot Settings, route persistence and recovery. Require optical evidence for motion and brightness. Verify audible FM, antenna loss, mute and route restoration before enabling it. |
-| 5 | Qualify distribution | Use one identified payload. Verify recovery, installation scope, data-loss warning, package size, hashes, source, licences and installer behaviour separately on each supported platform. Inspect the actual updater listing and mirrors. Require explicit release approval. |
+| Stage | Work and evidence required to proceed |
+|---|---|
+| 1 · Rebuild independently | Recreate the toolchain from documented inputs, verify licences and digests, rebuild the pinned player and compare APK and nested resources. Investigate every difference before signing. |
+| 2 · Integrate privately | Combine the reviewed player, compatible receiver and boot components. Exercise the three paths below independently. Record component versions, supported hardware and recovery dependencies. Remove diagnostic-only behaviour before nominating a candidate. |
+| 3 · Prove recovery before installation | Match hardware and original partitions, verify a separate backup including hidden settings, check app signatures and rehearse recovery without Android. Require a proven restore path for every affected partition and explicit authorisation before any write. |
+| 4 · Test one complete candidate | Repeat all three blocker checks on the same image. Verify clean setup and upgrade, no card, large libraries, interrupted writes, low space, card removal, USB return, bookmarks and resume after reboot. Exercise chapters, speed, wheel, Bluetooth, clock, sleep, wake and custom themes. Recheck affected tests after any change. |
+| 5 · Qualify delivery | Verify package identity, sizes, checksums, source, rights, rollback and data-loss warnings. Test each advertised installer separately. Check updater selection and mirrors for unintended prerelease exposure. Keep candidates out of public feeds. Release only after owner approval under the [release policy](RELEASE_POLICY.md). |
+
+Use [NIST secure development guidance](https://www.nist.gov/publications/secure-software-development-framework-ssdf-version-11-recommendations-mitigating-risk) to review provenance and protect release inputs. Keep signing keys, raw traces and device backups private.
+
+## What closes the three blockers
+
+* **[#20 FM reception](https://github.com/SPYCEMAGIC/Y2-Rockbox/issues/20)** — Compare actual programme audio on multiple known stations with a fixed antenna position, on battery and USB. Verify sustained reception, retuning, headphone removal, interruption, mute, power-down and route restoration without a computer. A signal reading or an active mixer cannot prove speech or music is audible. Track Stock launch permission separately under #17.
+* **[#21 SPYCE motion](https://github.com/SPYCEMAGIC/Y2-Rockbox/issues/21)** — Identify the panel and trace which image actually reaches it from first light through loader, kernel and Android. Compare fixed-camera footage with original frame timing. Require immediate rotation, no frozen opening, stale icons or black gap, and a brief title on the Rockbox route. [Android boot timing](https://source.android.com/docs/core/perf/boot-times) and [app launch timing](https://developer.android.com/topic/performance/vitals/launch-time) cover different stages.
+* **[#22 Brightness](https://github.com/SPYCEMAGIC/Y2-Rockbox/issues/22)** — Correlate backlight control with locked-exposure measurements of a constant reference area. Check for unintended steps or flicker through menu reveal at different saved brightness settings. Record measurement uncertainty. A constant requested level alone is insufficient.
+
+Repeat cold starts for Rockbox, Stock and Boot Settings, with and without USB where supported. Verify saved button mappings, time to usable controls and safe fallback. Record failures as well as successful runs. See the [creator guide](CREATOR_GUIDE.md) for ways to help without installing firmware.
 
 ## Where to help
 
