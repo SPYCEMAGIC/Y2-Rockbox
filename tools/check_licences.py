@@ -24,7 +24,7 @@ def check(rows, distribution=False):
 
 
 def check_player(report):
-    expected = '91c54c5b0ab6961d4c67175d79fe19221c5d0e5e7b86d901e1c9d233b70c5afb'
+    expected = '90145987167dcacbefa02d11e042f44eded17052561d5d2d218e51ca45a56e82'
     if report['metadata']['component']['hashes'] != [{'alg':'SHA-256','content':expected}]:
         raise ValueError('Unexpected reference APK')
     names = set()
