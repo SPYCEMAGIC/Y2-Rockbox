@@ -1,0 +1,163 @@
+[
+  {
+    "number": 35,
+    "title": "Review accessibility and control consistency across player screens",
+    "stage": "Ready",
+    "priority": "Medium",
+    "area": "interface"
+  },
+  {
+    "number": 34,
+    "title": "Measure battery use, suspend and wake reliability",
+    "stage": "Ready",
+    "priority": "Medium",
+    "area": "power"
+  },
+  {
+    "number": 33,
+    "title": "Audit historical source availability, licensing and privacy",
+    "stage": "In progress",
+    "priority": "Critical",
+    "area": "governance"
+  },
+  {
+    "number": 32,
+    "title": "Qualify the stable updater channel and installer selection",
+    "stage": "Ready",
+    "priority": "Critical",
+    "area": "release"
+  },
+  {
+    "number": 31,
+    "title": "Reproduce the unsigned player build on a second host",
+    "stage": "In progress",
+    "priority": "High",
+    "area": "build"
+  },
+  {
+    "number": 30,
+    "title": "Handle USB storage handoff and removable media changes safely",
+    "stage": "Ready",
+    "priority": "High",
+    "area": "library"
+  },
+  {
+    "number": 29,
+    "title": "Verify theme installation, switching and 480 × 360 compatibility",
+    "stage": "Ready",
+    "priority": "High",
+    "area": "interface"
+  },
+  {
+    "number": 28,
+    "title": "Qualify audiobook chapters, playback speed and resume",
+    "stage": "Ready",
+    "priority": "High",
+    "area": "playback"
+  },
+  {
+    "number": 27,
+    "title": "Automate the dual-boot route and Boot Settings regression matrix",
+    "stage": "In progress",
+    "priority": "High",
+    "area": "boot"
+  },
+  {
+    "number": 26,
+    "title": "Preserve settings and custom resources across upgrades",
+    "stage": "In progress",
+    "priority": "High",
+    "area": "library"
+  },
+  {
+    "number": 25,
+    "title": "Protect the music database against interrupted writes and storage loss",
+    "stage": "In progress",
+    "priority": "Critical",
+    "area": "library"
+  },
+  {
+    "number": 24,
+    "title": "Verify recovery and rollback without a working Android installation",
+    "stage": "Ready",
+    "priority": "Critical",
+    "area": "release"
+  },
+  {
+    "number": 23,
+    "title": "Build and verify a single integrated Y2 firmware candidate",
+    "stage": "Ready",
+    "priority": "Critical",
+    "area": "build"
+  },
+  {
+    "number": 22,
+    "title": "Startup brightness — eliminate the visible dimming before SPYCE starts moving",
+    "stage": "In progress",
+    "priority": "Critical",
+    "area": "boot"
+  },
+  {
+    "number": 21,
+    "title": "Startup animation — keep the original SPYCE spin moving from first light",
+    "stage": "In progress",
+    "priority": "Critical",
+    "area": "boot"
+  },
+  {
+    "number": 20,
+    "title": "FM radio — sustain clear programme audio and restore the audio route reliably",
+    "stage": "In progress",
+    "priority": "Critical",
+    "area": "radio"
+  },
+  {
+    "number": 17,
+    "title": "[Bug]: FM Radio menu item does nothing — Permission Denial starting stock FMMainActivity",
+    "stage": "In progress",
+    "priority": "High",
+    "area": "radio"
+  },
+  {
+    "number": 14,
+    "title": "[Bug]: Pitch screen will not open",
+    "stage": "Verification",
+    "priority": "High",
+    "area": "playback"
+  },
+  {
+    "number": 13,
+    "title": "[Bug]: Database finds 0 files without a microSD card",
+    "stage": "Verification",
+    "priority": "High",
+    "area": "library"
+  },
+  {
+    "number": 12,
+    "title": "[Bug]: Crash when initializing/updating database",
+    "stage": "Verification",
+    "priority": "Critical",
+    "area": "library"
+  },
+  {
+    "number": 11,
+    "title": "[Bug]: CE Updater 2.0.4 - ROM Not Found & Missing Browse Files Option",
+    "stage": "Triage",
+    "priority": "High",
+    "area": "release"
+  },
+  {
+    "number": 10,
+    "title": "[Bug]: Rockbox not including SD card files in database",
+    "stage": "Verification",
+    "priority": "High",
+    "area": "library"
+  },
+  {
+    "number": 7,
+    "title": "[Beta test]:  Test Bluetooth playback and controls on Beta",
+    "stage": "Verification",
+    "priority": "High",
+    "area": "playback"
+  }
+]

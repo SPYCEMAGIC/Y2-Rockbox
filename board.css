@@ -1,0 +1,27 @@
+:root{color-scheme:dark;font:16px/1.5 system-ui,sans-serif;background:#091417;color:#f1f7f7;--mint:#81e8d0;--line:#2e464b}
+*{box-sizing:border-box}
+body{margin:auto;max-width:1700px;padding:0 clamp(16px,4vw,64px)}
+header,.intro,.controls,nav,.meta,h2{display:flex;align-items:center;flex-wrap:wrap;gap:14px}
+header,.meta,h2{justify-content:space-between}
+header,footer{padding:24px 0;color:var(--mint);font-size:.86rem;border-bottom:1px solid var(--line)}
+nav{gap:20px}a{color:inherit;text-underline-offset:4px}
+h1{font-size:clamp(1.65rem,4vw,3.2rem);letter-spacing:-.05em;line-height:1.14;margin:0}
+.intro{margin-top:36px;gap:22px}
+.hold{background:#412f1c;color:#ffcf90;border-radius:20px;padding:6px 14px;font-size:.85rem}
+.controls{align-items:end;margin-top:28px}
+label,#message,footer,.meta{color:#b1c7cd;font-size:.83rem}
+label:first-child{flex:1 1 220px}
+input,select,button{display:block;font:inherit;font-size:.95rem;color:inherit;padding:10px 12px;background:#132428;border:1px solid #48666d;border-radius:7px;min-height:46px;margin-top:5px}
+input,select{width:100%;color:#fff}button{cursor:pointer}button:last-child{background:var(--mint);color:#071516;font-weight:650}
+#board{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin:24px 0}
+h2{font-size:.97rem;border-top:3px solid var(--line);padding-top:12px}
+section:nth-child(3) h2,section:nth-child(5) h2{border-color:var(--mint)}
+article a{display:block;border:1px solid var(--line);background:#122327;padding:15px;margin:12px 0;border-radius:9px;text-decoration:none;font-size:.96rem;overflow-wrap:anywhere}
+article a:hover{border-color:var(--mint)}:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
+.meta{gap:4px;font-variant-numeric:tabular-nums;margin-bottom:10px}
+small{display:block;margin-top:16px;color:var(--mint);text-transform:capitalize}
+.critical{color:#ffac9e}.high{color:#ffcf90}
+footer{border-top:1px solid var(--line);border-bottom:0}
+@media(max-width:1100px){#board{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){#board{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){#board{display:block}label{flex:1 1 42%}section{margin-bottom:24px}}
