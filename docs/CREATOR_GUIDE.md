@@ -26,13 +26,15 @@ git rev-parse HEAD
 python3 -B tools/y2-check/run.py
 ```
 
-Use macOS with Apple Clang and Python 3.11 or later. The submodule checkout is normally detached. A leading space in submodule status means its revision matches. A plus means it differs and a minus means it has not been initialised. For changes, use a fork of the player and a branch based on development/y2-player as described in [CONTRIBUTING](../CONTRIBUTING.md).
+Use Python 3.11 or later and either macOS with Apple Clang or Ubuntu 24.04 with Clang. The Ubuntu rehearsal used `clang`, `libclang-rt-dev`, `libc6-dev`, `libstdc++-13-dev`, `python3`, `make`, `openjdk-17-jdk-headless` and `unzip`. The submodule checkout is normally detached. A leading space in submodule status means its revision matches. A plus means it differs and a minus means it has not been initialised. For changes, use a fork of the player and a branch based on development/y2-player as described in [CONTRIBUTING](../CONTRIBUTING.md).
 
 | Check | Command from player root | What it covers |
 |---|---|---|
 | Smoke | `python3 -B tools/y2-check/run.py` | Profile, roots, short scans, CUE, QuickTime chapter cases and playback callbacks |
 | Extended | `python3 -B tools/y2-check/run.py --full` | Two 11,000-track layouts, reopens and injected storage failures |
 | Java | `bash tools/y2-check/viewers.sh` with JDK 17 on PATH | First install, corrupt files, upgrades and missing viewers |
+| Migration | `bash tools/y2-check/migration.sh` with JDK 17 | Synthetic interrupted updates, retry, retained edits, corrupt resources and marker checks |
+| Credits | `python3 -B tools/y2-check/test_notices.py` | Reject missing packaged notices, font terms and theme attribution |
 | Android | [Unsigned build guide](https://github.com/SPYCEMAGIC/rockbox-y1/blob/development/y2-player/tools/y2-build/README.md) | Local toolchain, network isolation during compilation and APK contents |
 
 The host harness uses temporary fixtures. Real power loss, Android permissions, USB ownership, hardware volume, Bluetooth reconnect, optical brightness, display continuity and FM intelligibility require separate device evidence. Do not flash a device to contribute.

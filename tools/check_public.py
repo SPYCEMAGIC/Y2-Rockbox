@@ -12,11 +12,11 @@ blocked = re.compile(
     r'(?i)(?:^|/)(?:\.env(?:\..*)?|\.codex|captures|private|signing|local-inputs|'
     r'local-state|records|backups|evidence|secrets|device-dumps|id_rsa|id_ed25519)(?:/|$)'
     r'|\.(?:pem|key|jks|keystore|p12|pfx|eml|msg|log|dmp|dump|apk|zip|7z|rar|tar|gz|'
-    r'img|raw|bin|rom|sqlite3?|mp3|m4b|flac|mp4|wav|mov|heic|jpg|jpeg|png|pdf)$')
+    r'img|raw|bin|rom|aab|ipa|ovpn|mobileprovision|p8|der|sqlite3?|mp3|m4b|flac|mp4|wav|mov|heic|jpg|jpeg|png|pdf)$')
 patterns = {
     'key material': rb'-----BEGIN (?:PRIVATE|RSA PRIVATE|OPENSSH PRIVATE|EC PRIVATE) KEY-----',
     'credential pattern': rb'(?:gh[pousr]_|github_pat_)[a-zA-Z0-9_]{32,}|https?://[^\s/:<>]+:[^\s/@<>]+@',
-    'home directory': rb'(?:/U[s]ers/|[A-Za-z]:[\\/]Users[\\/])[^/\\\s"\x27<>]+[/\\]',
+    'home directory': rb'(?i)(?:/U[s]ers/|/h[o]me/|/V[o]lumes/|/var/fo[l]ders/|[A-Za-z]:[\\/]Users[\\/])[^/\\\s"\x27<>]+[/\\]',
     'device identifier': rb'(?i)(?:serialno|imei|emmc[_ ]?cid|bt_addr)[\] :=\[\t"\x27]+[a-f0-9]{12,}',
 }
 def checks(path, data):
@@ -25,7 +25,7 @@ def checks(path, data):
     if b'\0' in data or len(data) > 1024 * 1024:
         yield 'binary or oversized content'
     for reason, pattern in patterns.items():
-        if re.search(pattern, data):
+        if re.search(pattern, data) or re.search(pattern, path.encode()):
             yield reason
 
 def main():
@@ -68,6 +68,12 @@ def main():
                     if unquote(fragment) not in anchors:
                         print(ascii(path), 'missing section', ascii(fragment))
                         errors += 1
+    expected = (b'[submodule "11_rockbox_android/rockbox-y1"]\n'
+                b'\tpath = rockbox\n'
+                b'\turl = https://github.com/SPYCEMAGIC/rockbox-y1.git\n')
+    if subprocess.check_output(['git','show',':.gitmodules'],cwd=root) != expected:
+        print('Unexpected player checkout configuration')
+        errors += 1
     if not player or player not in (root/'docs/POST_V25.md').read_text():
         print('Review and document the pinned player revision')
         errors += 1

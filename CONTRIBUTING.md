@@ -18,7 +18,7 @@ SPYCEMAGIC maintains the official Y2 project, controls its GitHub repositories a
 
 ## Test locally
 
-On a Mac with Apple Clang and Python 3.11 or newer, use a fresh directory.
+Use Python 3.11 or newer on macOS with Apple Clang or Ubuntu 24.04 with Clang and its sanitizer runtime. Follow the [creator guide](docs/CREATOR_GUIDE.md) for dependencies and use a fresh directory.
 
 ```sh
 git clone --single-branch --branch development/y2-player https://github.com/SPYCEMAGIC/rockbox-y1.git y2-player
@@ -31,6 +31,6 @@ The full suite uses synthetic media and temporary databases. No player or vendor
 
 ## Keep submissions safe
 
-Submit one change per review. Exclude binaries, stock images, personal media, logs, signing keys, device identifiers, backups and extracted vendor components. Use synthetic examples. For themes, include original source, attribution, redistribution terms and screenshots made with sample metadata. For a security concern, avoid posting private material or exploit details publicly. Use [private vulnerability reporting](SECURITY.md).
+Submit one change per review. Exclude binaries, stock images, personal media, logs, signing keys, device identifiers, backups and extracted vendor components. Use synthetic examples. For themes, include original source, attribution and redistribution terms. Attach any preview made with synthetic metadata to the review only. Keep binary previews out of the parent Git tree. For a security concern, avoid posting private material or exploit details publicly. Use [private vulnerability reporting](SECURITY.md).
 
 Only SPYCEMAGIC approves official builds, signing and publication. Community updater and mirror maintainers independently control their own services. A source commit, successful test or listing does not approve a download.

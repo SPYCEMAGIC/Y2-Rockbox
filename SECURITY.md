@@ -13,3 +13,9 @@ Current Y2 player development and project documentation are maintained. Historic
 ## If information was posted by mistake
 
 Stop sharing the material. Revoke or rotate an exposed credential with its issuer immediately. Record the affected URL and time without copying the value. Privately report the location. Deleting a branch or editing a post cannot remove other copies. Maintainers should check history, assets, caches and forks before announcing containment.
+
+## Maintainer triage
+
+Review GitHub security advisories, dependency alerts, static analysis, Android security bulletins and upstream Rockbox changes weekly and before release. Record affected revisions, applicability, remediation, tests and residual risks privately. Track the impact of old SDKs and vendored native libraries separately because dependency alerts may miss them. Verify scans completed for each language before drawing conclusions. Keep fork workflows read-only and unprivileged. Never run contributions with a signing key, connected device or privileged self-hosted runner.
+
+Use [maintenance controls](MAINTAINERS.md) for recovery exercises. A corrected download cannot recall historical clones, forks, caches or external copies. Assess residual exposure and applicable obligations privately.

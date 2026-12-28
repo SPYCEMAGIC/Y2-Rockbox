@@ -28,7 +28,7 @@ def display(samples, period, tolerance, noise, cycle):
         raise ValueError("incomplete timing reference")
     faults = set()
     for t, frame, light in samples:
-        if not math.isfinite(t) or not math.isfinite(light) or not 0 <= frame < cycle:
+        if not math.isfinite(t) or not math.isfinite(light) or light < 0 or type(frame) is not int or not 0 <= frame < cycle:
             raise ValueError("invalid frame sample")
     for (a, i, _), (b, j, _) in zip(samples, samples[1:]):
         if b <= a:
@@ -41,7 +41,57 @@ def display(samples, period, tolerance, noise, cycle):
     return faults
 
 
+def fm_session(events):
+    """Synthetic state transitions. Each step carries independent observations."""
+    phase = "idle"
+    for event, wired, route, stable in events:
+        if event == "stop" and phase in {"muted", "playing", "stopping"}:
+            phase = "stopping"
+        elif event == "idle" and phase == "stopping" and route == "automatic":
+            phase = "released"
+        elif phase in {"stopping", "released"}:
+            raise ValueError("invalid shutdown sequence")
+        elif not wired or route != "indirect":
+            phase = "stopping"
+        elif event == "tune" and phase == "idle":
+            phase = "muted"
+        elif event == "listen" and phase == "muted" and stable:
+            phase = "playing"
+        elif event == "sample" and phase == "playing":
+            if not stable:
+                phase = "stopping"
+        else:
+            raise ValueError("unsafe transition")
+    return phase
+
+
 class PriorityExamples(unittest.TestCase):
+    def test_fm_session(self):
+        tune = ("tune", True, "indirect", False)
+        listen = ("listen", True, "indirect", True)
+        stopped = ("idle", False, "automatic", False)
+        for fault in [("sample", False, "indirect", True),
+                      ("sample", True, "speaker", True),
+                      ("sample", True, "indirect", False),
+                      ("stop", True, "indirect", True)]:
+            interrupted = [tune, listen, fault]
+            self.assertEqual(fm_session(interrupted), "stopping")
+            self.assertEqual(fm_session(interrupted+[stopped]), "released")
+            with self.assertRaises(ValueError):
+                fm_session(interrupted+[listen])
+        with self.assertRaises(ValueError):
+            fm_session([tune, ("listen", True, "indirect", False)])
+
+    def test_motion(self):
+        for t, i in [(300, 1), (50, 2), (50, 0)]:
+            self.assertEqual(display([(0,0,100),(t,i,100)],50,3,2,3), {"motion"})
+
+    def test_backlight(self):
+        self.assertEqual(display([(0,0,100),(50,1,93),(100,2,100)],50,3,2,3),
+                         {"brightness"})
+        with self.assertRaises(ValueError):
+            display([(0,0,100),(50,1,-1)],50,3,2,3)
+
     def test_fm(self):
         self.assertEqual(reception([-90], [-95], False, True), "programme unconfirmed")
         self.assertEqual(reception([-90], [-89], True, True), "check neighbours")

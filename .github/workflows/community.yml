@@ -15,5 +15,7 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 -B tools/check_public.py
+      - run: python3 -B tools/check_licences.py
+      - run: python3 -B tools/test_policy.py
       - run: python3 -B tools/test_y2_priorities.py
       - run: node tools/test_board.js

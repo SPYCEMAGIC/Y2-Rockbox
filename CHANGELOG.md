@@ -2,6 +2,8 @@
 
 ## Unreleased · 28 December 2026
 
+Player 155 adds packaged attribution, component restrictions, resource destination checks and an offline migration exercise. The [readiness milestone](docs/open-source-roadmap.md) tracks source governance, independent review and rights. Beta V2 now has a corrected [historical source download](docs/releases.md#beta-v2-historical-source).
+
 The reviewed player now lives at [rockbox/](rockbox). Current guides are in [docs/](docs/README.md). The [legacy tools](tools/legacy/README.md) preserve the earlier build environment for reference. Existing contributors should preserve local changes and use a fresh clone for the new layout.
 
 [Post-V2.5 field observations and engineering tasks](docs/POST_V25.md) now separate the private experiments from public player code. Three issues track FM reception, initial animation and backlight stability. Synthetic checks run in project CI. V2.6 is a planning target only.

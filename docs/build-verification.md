@@ -7,10 +7,22 @@ The [reviewed player](../rockbox) is an Android app. Compiling it requires neith
 ## Reproduce the comparison
 
 1. Use the [creator guide](CREATOR_GUIDE.md#reproduce-the-reviewed-source) to initialise the player. Record the commit with `git -C rockbox rev-parse HEAD`.
-2. Follow the [build recipe for player 152](https://github.com/SPYCEMAGIC/rockbox-y1/blob/10443aa30c1c86208e2a3def7911718223705166/tools/y2-build/README.md). Use the published archive hashes and review SDK terms. Keep every output outside the checkout.
+2. Follow the [build recipe for player 155](https://github.com/SPYCEMAGIC/rockbox-y1/blob/e5bb46e0295da8f503068664879aa07ed3d2ccdc/tools/y2-build/README.md). Use the published archive hashes and review SDK terms. Keep every output outside the checkout.
 3. Build twice from the same commit and image ID into empty directories. Compare with `python3 -B tools/y2-check/resources.py` from the player directory, passing both APK paths. Require identical bytes for the same inputs.
 4. Reconstruct the environment separately and repeat. Compare the nested resources as well as the outer APK. Retain compiler package versions, base image digest and SDK revisions alongside the results.
 5. If the hashes differ, inspect member names, contents and attributes. Keep the original files intact. Changing a compiler record to force equality invalidates the comparison.
+
+## Player 155 reference
+
+The reviewed source is `e5bb46e0295da8f503068664879aa07ed3d2ccdc`. Two fresh containers on one host produced identical unsigned APKs and inventories. Compare unsigned APK SHA-256 `90145987167dcacbefa02d11e042f44eded17052561d5d2d218e51ca45a56e82` and the [CycloneDX file inventory](development/player-155.cdx.json). The inventory covers 273 files, expanding the nested resource archive. It supplies hashes only. Rights clearance is tracked in the [register](../THIRD_PARTY_NOTICES.md).
+
+The [329-package environment](development/packages-155.tsv) gives package name, version and architecture from the offline Linux AMD64 image. Record your environment with the command below and compare from the parent checkout. Use your locally reconstructed SDK image ID. Check every difference before interpreting a mismatch.
+
+```sh
+docker run --rm --network none --platform linux/amd64 --entrypoint dpkg-query "$IMAGE" -W '-f=${binary:Package}\t${Version}\t${Architecture}\n' | diff -u docs/development/packages-155.tsv -
+```
+
+Package availability from live mirrors may change. A recorded package list cannot guarantee that historical inputs remain retrievable. An independent host is still required.
 
 ## Results for player 152
 
