@@ -4,7 +4,7 @@ SPYCEMAGIC maintains the official Y2 project, controls its GitHub repositories a
 
 ## Pick a starting point
 
-* For library, playback and audiobook work, target [development/y2-player](https://github.com/SPYCEMAGIC/rockbox-y1/tree/development/y2-player) on the player fork. The default Y1 branch serves a different purpose.
+* For library, playback and audiobook work, target [development/y2-player](https://github.com/SPYCEMAGIC/rockbox-y1/tree/development/y2-player) on the player fork. This is the default branch. The historical y1 branch is preserved for Y1.
 * For documentation and support, target this repository's main branch. Main pins reviewed development source. Use [support](docs/Y2_SUPPORT.md) for the historical V2.5 player.
 * For bug reports, include the build, starting firmware, host OS, installer version, exact step, expected behaviour and observed result. A redacted report is enough. Avoid repeating a failed write.
 

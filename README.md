@@ -2,7 +2,7 @@
 
 Rockbox runs on the Y2’s Android firmware alongside the original Stock player. The project maintains the 480 × 360 interface, physical controls, music library and dual-boot integration.
 
-[Player source](rockbox) · [Developer guide](docs/CREATOR_GUIDE.md) · [Support](docs/Y2_SUPPORT.md) · [Roadmap](docs/Y2_ROADMAP.md) · [Changes](CHANGELOG.md)
+[Engineering board](https://spycemagic.github.io/Y2-Rockbox/) · [V2.6 milestone](https://github.com/SPYCEMAGIC/Y2-Rockbox/milestone/1) · [Player source](rockbox) · [Developer guide](docs/CREATOR_GUIDE.md) · [Support](docs/Y2_SUPPORT.md) · [Roadmap](docs/Y2_ROADMAP.md) · [Changes](CHANGELOG.md)
 
 > **V2.6 is in development. Firmware distribution is on hold.** The historical [V2.5 beta](docs/releases.md) erases internal data. Avoid mirrored Beta V2 portable installers. They can leave an erased player unable to boot.
 

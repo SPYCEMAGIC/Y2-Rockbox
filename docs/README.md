@@ -7,6 +7,7 @@
 | Resolve a problem | [Support and known limitations](Y2_SUPPORT.md) |
 | Verify a historical download or check recovery requirements | [Firmware reference](releases.md) |
 | Investigate radio, animation or brightness | [Post-V2.5 observations](POST_V25.md) |
+| Find an open task | [Engineering board](https://spycemagic.github.io/Y2-Rockbox/) · [V2.6 milestone](https://github.com/SPYCEMAGIC/Y2-Rockbox/milestone/1) |
 | Review the next firmware milestone | [V2.6 roadmap](Y2_ROADMAP.md) and [release policy](RELEASE_POLICY.md) |
 
 ## Existing checkouts

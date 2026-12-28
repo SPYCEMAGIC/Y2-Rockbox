@@ -8,6 +8,12 @@ Use [issues](https://github.com/SPYCEMAGIC/Y2-Rockbox/issues) to describe the us
 
 The [roadmap](Y2_ROADMAP.md) defines current priorities. Code owner routing helps direct reviews. It does not transfer rights or enforce approval by itself. Automation can check documentation or run synthetic tests. It has no mandate to sign, upload or promote releases.
 
+## Change control
+
+Use a pull request for main and development/y2-player. Bring the branch up to date and pass the required GitHub Actions check before merging. The project check is named `review` and the player check is named `test`. Resolve review conversations before merge. The maintainer decides whether to merge. A green check does not approve distribution.
+
+Maintain one area, priority and status label per open engineering issue. Triage establishes scope. Ready means the task has acceptance criteria. In progress means implementation or diagnosis is underway. Verification requires evidence for the affected version. Close issues with the evidence and any remaining limits. Critical issues block stable promotion.
+
 ## Release evidence
 
 Before approving a build, record the exact public parent and player revisions, toolchain version and digest, input provenance and permissions, asset licence inventory, package SHA-256, size, partition fit and a tested recovery path. Keep signed private data, keys, raw logs and device identities out of public evidence.

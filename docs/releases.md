@@ -2,6 +2,12 @@
 
 > **Historical firmware only.** V2.5 erases internal data. Avoid the mirrored Beta V2 portable installers. Check [current support guidance](Y2_SUPPORT.md) before deciding what to do.
 
+## Choosing a version
+
+All three official historical releases are prereleases. There is currently no stable release. A request for GitHub’s latest stable release can therefore return no result. Never fall back to the oldest beta or select by filename. Third-party catalogues may still show older release information. Use the exact project tag and corresponding checksums.
+
+Source downloads from mirrors can differ from the official archive. Use the V2.5 revision below for historical review. Earlier source archives are under review. Please avoid redistributing old copies or sharing raw diagnostic records.
+
 ## V2.5 prerelease · v0.2.5-beta
 
 **For source review**, use the [V2.5 source revision 07](https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.5-beta/Y2-Rockbox-V2.5-Source-r07.zip) and [release checksums](https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.5-beta/SHA256SUMS.txt). This replacement removes machine-specific records and includes the populated player, clean unsigned build and component checks. GitHub’s automatic tag snapshots omit the player submodule and may retain historical metadata. Avoid redistributing them or the retired ZIP.
@@ -22,6 +28,8 @@ Read the [V2.5 release notes](https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/
 
 - **Beta V2 · v0.2.0-beta** requires the Stock 3.1.7 lineage and a guarded five-partition update-only installer. The Windows legacy bundle includes only five firmware images and cannot restore an erased player. Never rename an update-only archive to `rom_y2.zip`, feed it to a full installer or combine it with Stock files. The proposed catalogue integration in [PR #45](https://github.com/y1-community/Innioasis-Updater/pull/45) was closed. [PR #48](https://github.com/y1-community/Innioasis-Updater/pull/48) changed catalogue routing.
 - **V1 · v0.1.0-beta** also has a file named `rom_y2.zip`. Its firmware and instructions are different. Check the tag even if the updater calls a release stable.
+
+For the original V1 beta only, the ROM checksum appeared in the release notes separately from the checksum file. Its SHA-256 is `40636d86943f6f0a1461b6d8c9285a1a50252253447b3dc7d11743533a88e4de`. This identifies the old archive and conveys no installation recommendation.
 
 ## Recovery and troubleshooting
 

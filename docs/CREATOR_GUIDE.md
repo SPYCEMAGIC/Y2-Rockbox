@@ -14,7 +14,7 @@ Start here for the Innioasis Y2. The Y2 runs an Android-hosted Rockbox player wi
 
 ## Reproduce the reviewed source
 
-The parent repository contains project guidance, issue templates, historical tooling and a **pinned player submodule**. Its main branch tracks a reviewed development snapshot. A release tag identifies a different snapshot. The player fork's default branch is for Y1.
+The parent repository contains project guidance, issue templates, historical tooling and a **pinned player submodule**. Its main branch tracks a reviewed development snapshot. A release tag identifies a different snapshot. The player fork now opens on development/y2-player. Use the pinned submodule for reproducible builds.
 
 ```sh
 git clone --depth 1 --branch main https://github.com/SPYCEMAGIC/Y2-Rockbox.git

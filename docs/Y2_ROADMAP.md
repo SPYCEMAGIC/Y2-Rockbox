@@ -4,6 +4,10 @@
 
 **Goal** — An offline player that preserves libraries and listening position, starts predictably, keeps Stock available and can be recovered without relying on a working Android installation.
 
+[Engineering board](https://spycemagic.github.io/Y2-Rockbox/) · [V2.6 milestone](https://github.com/SPYCEMAGIC/Y2-Rockbox/milestone/1)
+
+The board reads live issues from the milestone. If GitHub is unavailable it labels the dated fallback snapshot. Use the milestone for the authoritative list. No target date is implied.
+
 ## Three primary blockers for V2.6
 
 Work in parallel on [FM reception #20](https://github.com/SPYCEMAGIC/Y2-Rockbox/issues/20), [SPYCE motion #21](https://github.com/SPYCEMAGIC/Y2-Rockbox/issues/21) and [brightness stability #22](https://github.com/SPYCEMAGIC/Y2-Rockbox/issues/22). [Engineering notes and contribution examples](POST_V25.md) cover all three. Each needs evidence on the same candidate. The sequence below describes qualification dependencies.
@@ -33,6 +37,18 @@ Use [NIST secure development guidance](https://www.nist.gov/publications/secure-
 * **[#22 Brightness](https://github.com/SPYCEMAGIC/Y2-Rockbox/issues/22)** — Correlate backlight control with locked-exposure measurements of a constant reference area. Check for unintended steps or flicker through menu reveal at different saved brightness settings. Record measurement uncertainty. A constant requested level alone is insufficient.
 
 Repeat cold starts for Rockbox, Stock and Boot Settings, with and without USB where supported. Verify saved button mappings, time to usable controls and safe fallback. Record failures as well as successful runs. See the [creator guide](CREATOR_GUIDE.md) for ways to help without installing firmware.
+
+## Engineering work by release requirement
+
+| Requirement | Tracked work |
+|---|---|
+| Build and recovery | [Integrated candidate #23](https://github.com/SPYCEMAGIC/Y2-Rockbox/issues/23), [Recovery without Android #24](https://github.com/SPYCEMAGIC/Y2-Rockbox/issues/24), [Second-host rebuild #31](https://github.com/SPYCEMAGIC/Y2-Rockbox/issues/31) |
+| Data integrity | [Interrupted writes #25](https://github.com/SPYCEMAGIC/Y2-Rockbox/issues/25), [Resource migration #26](https://github.com/SPYCEMAGIC/Y2-Rockbox/issues/26), [USB and removable media #30](https://github.com/SPYCEMAGIC/Y2-Rockbox/issues/30) |
+| Startup and playback | [Boot matrix #27](https://github.com/SPYCEMAGIC/Y2-Rockbox/issues/27), [Audiobooks #28](https://github.com/SPYCEMAGIC/Y2-Rockbox/issues/28), [Power and wake #34](https://github.com/SPYCEMAGIC/Y2-Rockbox/issues/34) |
+| Interface | [Themes #29](https://github.com/SPYCEMAGIC/Y2-Rockbox/issues/29), [Accessibility and controls #35](https://github.com/SPYCEMAGIC/Y2-Rockbox/issues/35) |
+| Distribution | [Stable updater selection #32](https://github.com/SPYCEMAGIC/Y2-Rockbox/issues/32), [Source, licensing and privacy #33](https://github.com/SPYCEMAGIC/Y2-Rockbox/issues/33) |
+
+The historical beta feedback tracker, updater artwork and community invitation remain outside the firmware milestone. Track them separately below.
 
 ## Where to help
 
