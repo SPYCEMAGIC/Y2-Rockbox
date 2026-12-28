@@ -4,6 +4,12 @@
 
 **Goal** — An offline player that preserves libraries and listening position, starts predictably, keeps Stock available and can be recovered without relying on a working Android installation.
 
+## Three primary blockers for V2.6
+
+Work in parallel on [FM reception #20](https://github.com/SPYCEMAGIC/Y2-Rockbox/issues/20), [SPYCE motion #21](https://github.com/SPYCEMAGIC/Y2-Rockbox/issues/21) and [brightness stability #22](https://github.com/SPYCEMAGIC/Y2-Rockbox/issues/22). [Engineering notes and contribution examples](POST_V25.md) cover all three. Each needs evidence on the same candidate. The sequence below describes qualification dependencies.
+
+## Qualification sequence
+
 | Order | Work | Evidence required before moving on |
 |---|---|---|
 | 1 | Establish one reproducible player revision | Pin source, resource licences, toolchain and input digests. Build twice from clean environments and account for every differing byte. Keep signing separate. |

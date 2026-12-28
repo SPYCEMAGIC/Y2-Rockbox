@@ -4,6 +4,7 @@ Start here for the Innioasis Y2. The Y2 runs an Android-hosted Rockbox player wi
 
 | I want to… | Where to start | Useful first contribution |
 |---|---|---|
+| Help with the three release blockers | [FM, first-light animation and brightness](POST_V25.md) | Extend one synthetic case and explain the remaining measurement gap |
 | Fix a library scan | [Database worker](https://github.com/SPYCEMAGIC/rockbox-y1/blob/development/y2-player/apps/tagcache.c) | A synthetic layout with a missing root, deep path or changed media |
 | Improve audiobook controls | [Player map](https://github.com/SPYCEMAGIC/rockbox-y1/blob/development/y2-player/docs/Y2-DEVELOPMENT.md) | A generated chapter fixture with expected seek positions and cancel behaviour |
 | Design a theme | [Theme guide](#themes) | A clean-room 480 × 360 example with original assets and licences |
@@ -51,4 +52,4 @@ Private keys, device captures, internal logs and handoffs, test-unit identifiers
 
 ## Choosing the right guide
 
-[Support](Y2_SUPPORT.md) covers existing firmware. [Roadmap](Y2_ROADMAP.md) tracks future work. [Release policy](RELEASE_POLICY.md) explains what must pass before publication. Files with historical build numbers, the 00_tools scripts and vendor conversion utilities describe earlier environments. Some can write devices or expect old proprietary inputs. Do not run them for current development. The only project-side contributor check is `python3 -B tools/check_public.py` after staging intended files.
+[Support](Y2_SUPPORT.md) covers existing firmware. [Roadmap](Y2_ROADMAP.md) tracks future work. [Release policy](RELEASE_POLICY.md) explains what must pass before publication. Files with historical build numbers, the 00_tools scripts and vendor conversion utilities describe earlier environments. Some can write devices or expect old proprietary inputs. Do not run them for current development. Run `python3 -B tools/test_y2_priorities.py` and, after staging intended files, `python3 -B tools/check_public.py` from the project root.
