@@ -14,7 +14,7 @@ A progress percentage alone cannot establish whether the write finished. Avoid d
 
 ### Why is V2.5 visible with nightly builds disabled?
 
-The [Neo catalogue](https://github.com/y1-community/updater-ce-neo/blob/86e42f2f9d4585111505a53d69514b21d8702f8e/src/catalog.py#L2383-L2419) can show Y2 Rockbox prereleases during normal browsing. Check the project tag and installation type before downloading. V2.5 uses a full ROM named `rom_y2.zip` and includes Stock 3.2FM. That filename also occurs in older releases. See the [version guide](../README.md) and [naming history](https://github.com/SPYCEMAGIC/Y2-Rockbox/issues/6).
+The [Neo catalogue](https://github.com/y1-community/updater-ce-neo/blob/86e42f2f9d4585111505a53d69514b21d8702f8e/src/catalog.py#L2383-L2419) can show Y2 Rockbox prereleases during normal browsing. Check the project tag and installation type before downloading. V2.5 uses a full ROM named `rom_y2.zip` and includes Stock 3.2FM. That filename also occurs in older releases. See the [version guide](releases.md) and [naming history](https://github.com/SPYCEMAGIC/Y2-Rockbox/issues/6).
 
 ## Music, audiobooks and controls
 

@@ -5,16 +5,16 @@ SPYCEMAGIC maintains the official Y2 project, controls its GitHub repositories a
 ## Pick a starting point
 
 * For library, playback and audiobook work, target [development/y2-player](https://github.com/SPYCEMAGIC/rockbox-y1/tree/development/y2-player) on the player fork. The default Y1 branch serves a different purpose.
-* For documentation and support, target this repository's main branch. Main pins reviewed development source. Use [support](00_project_docs/Y2_SUPPORT.md) for the historical V2.5 player.
+* For documentation and support, target this repository's main branch. Main pins reviewed development source. Use [support](docs/Y2_SUPPORT.md) for the historical V2.5 player.
 * For bug reports, include the build, starting firmware, host OS, installer version, exact step, expected behaviour and observed result. A redacted report is enough. Avoid repeating a failed write.
 
 ## Before your first commit
 
-1. Read the [conduct policy](CODE_OF_CONDUCT.md) and [creator guide](00_project_docs/CREATOR_GUIDE.md). Search existing issues. You may start a small documentation or test improvement without waiting for permission.
+1. Read the [conduct policy](CODE_OF_CONDUCT.md) and [creator guide](docs/CREATOR_GUIDE.md). Search existing issues. You may start a small documentation or test improvement without waiting for permission.
 2. Fork the relevant repository, clone your own fork and make a topic branch. Select the player base explicitly when needed. The parent submodule is a pinned reference. Send player changes to the player repository first.
 3. Review your Git identity locally with `git var GIT_AUTHOR_IDENT`. Use the [GitHub email privacy instructions](https://docs.github.com/en/account-and-profile/how-tos/email-preferences/setting-your-commit-email-address) if you want your personal email kept out of commit history. Never paste the output into an issue.
 4. Stage only intended paths. Review `git diff --cached --stat`, `git diff --cached` and `git diff --cached --check`. In the parent, also run `python3 -B tools/check_public.py`. It inspects tracked and staged blobs and checks relative document links. It cannot prove the absence of secrets. Check new files, metadata and screenshots by hand.
-5. Push your topic branch to your fork. Open a pull request against SPYCEMAGIC/Y2-Rockbox main or SPYCEMAGIC/rockbox-y1 development/y2-player. Include a test case, results, limitations and any migration or rollback needs. [Review policy](00_project_docs/RELEASE_POLICY.md) explains who decides.
+5. Push your topic branch to your fork. Open a pull request against SPYCEMAGIC/Y2-Rockbox main or SPYCEMAGIC/rockbox-y1 development/y2-player. Include a test case, results, limitations and any migration or rollback needs. [Review policy](docs/RELEASE_POLICY.md) explains who decides.
 
 ## Test locally
 

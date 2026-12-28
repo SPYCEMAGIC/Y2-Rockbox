@@ -1,4 +1,4 @@
-> **Historical record.** For current guidance use [support](Y2_SUPPORT.md) or [the creator guide](CREATOR_GUIDE.md). Do not run these instructions on a player.
+> **Historical record.** For current guidance use [support](../Y2_SUPPORT.md) or [the creator guide](../CREATOR_GUIDE.md). Do not run these instructions on a player.
 
 # Y2 V88 Route Readback Repair — Build and Physical Test
 

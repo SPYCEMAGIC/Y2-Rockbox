@@ -5,7 +5,7 @@ Copyright (C) 2026 Y2 RockBox contributors and are licensed under the GNU
 General Public License, version 2 or (at your option) any later version
 (`GPL-2.0-or-later`). The complete license text is in `LICENSE`.
 
-The `11_rockbox_android/rockbox-y1` submodule is a modified Rockbox codebase.
+The `rockbox` submodule is a modified Rockbox codebase.
 It is a separate work with upstream history and license files, including
 `docs/COPYING` and `docs/LICENSES`. Those notices must remain with any source
 or binary distribution.

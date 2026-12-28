@@ -32,13 +32,15 @@ def main():
     files = subprocess.check_output(['git','ls-files','--stage','-z'],cwd=root)
     errors = 0
     count = 0
+    player = None
     for row in files.split(b'\0'):
         if not row:
             continue
         info,name = row.split(b'\t',1)
         mode,oid,stage = info.split()
         path = name.decode()
-        if mode == b'160000' and path == '11_rockbox_android/rockbox-y1':
+        if mode == b'160000' and path == 'rockbox' and stage == b'0':
+            player = oid.decode()
             continue
         if stage != b'0' or mode not in (b'100644', b'100755'):
             print('Unexpected mode or conflict')
@@ -51,13 +53,24 @@ def main():
             errors += 1
         if path.endswith('.md'):
             for href in re.findall(r'\]\(([^)\s]+)\)',data.decode()):
-                href = unquote(href.split('#',1)[0])
-                if not href or href.startswith(('https://','http://','mailto:')):
+                if href.startswith(('https://','http://','mailto:')):
                     continue
-                target = (root / PurePosixPath(path).parent / href).resolve()
+                relative, _, fragment = href.partition('#')
+                rel = PurePosixPath(path)
+                local = rel.parent / unquote(relative) if relative else rel
+                target = (root / local).resolve()
                 if not target.is_relative_to(root) or not target.exists():
                     print(ascii(path), 'broken or external local link')
                     errors += 1
+                elif fragment and target.suffix == '.md':
+                    headings = re.findall(r'^#{1,6} +(.+)$', target.read_text(), re.M)
+                    anchors = {re.sub(r'[^\w -]', '', h.lower()).replace(' ', '-') for h in headings}
+                    if unquote(fragment) not in anchors:
+                        print(ascii(path), 'missing section', ascii(fragment))
+                        errors += 1
+    if not player or player not in (root/'docs/POST_V25.md').read_text():
+        print('Review and document the pinned player revision')
+        errors += 1
     print(count,'indexed files checked,',errors,'findings')
     return int(errors != 0)
 

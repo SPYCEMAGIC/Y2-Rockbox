@@ -19,9 +19,9 @@ The parent repository contains project guidance, issue templates, historical too
 ```sh
 git clone --depth 1 --branch main https://github.com/SPYCEMAGIC/Y2-Rockbox.git
 cd Y2-Rockbox
-git submodule update --init --depth 1 -- 11_rockbox_android/rockbox-y1
+git submodule update --init --depth 1 -- rockbox
 git submodule status
-cd 11_rockbox_android/rockbox-y1
+cd rockbox
 git rev-parse HEAD
 python3 -B tools/y2-check/run.py
 ```
@@ -52,4 +52,4 @@ Private keys, device captures, internal logs and handoffs, test-unit identifiers
 
 ## Choosing the right guide
 
-[Support](Y2_SUPPORT.md) covers existing firmware. [Roadmap](Y2_ROADMAP.md) tracks future work. [Release policy](RELEASE_POLICY.md) explains what must pass before publication. Files with historical build numbers, the 00_tools scripts and vendor conversion utilities describe earlier environments. Some can write devices or expect old proprietary inputs. Do not run them for current development. Run `python3 -B tools/test_y2_priorities.py` and, after staging intended files, `python3 -B tools/check_public.py` from the project root.
+[Support](Y2_SUPPORT.md) covers existing firmware. [Roadmap](Y2_ROADMAP.md) tracks future work. [Release policy](RELEASE_POLICY.md) explains what must pass before publication. Files with historical build numbers, the [archived scripts](../tools/legacy/README.md) and vendor conversion utilities describe earlier environments. Some can write devices or expect old proprietary inputs. Do not run them for current development. Run `python3 -B tools/test_y2_priorities.py` and, after staging intended files, `python3 -B tools/check_public.py` from the project root.
