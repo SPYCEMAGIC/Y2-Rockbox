@@ -3,6 +3,7 @@
 | Task | Guide |
 | --- | --- |
 | Build the player, create a theme or add a test | [Creator guide](CREATOR_GUIDE.md) |
+| Compare unsigned player builds | [Build verification](build-verification.md) |
 | Resolve a problem | [Support and known limitations](Y2_SUPPORT.md) |
 | Verify a historical download or check recovery requirements | [Firmware reference](releases.md) |
 | Investigate radio, animation or brightness | [Post-V2.5 observations](POST_V25.md) |

@@ -12,7 +12,7 @@ Work in parallel on [FM reception #20](https://github.com/SPYCEMAGIC/Y2-Rockbox/
 
 Target **V2.6** for the next integrated firmware. Keep V2.5 as the historical beta. Reserve `v0.2.6` until all steps pass on one identified build and SPYCEMAGIC approves distribution. Player and receiver numbers identify individual Android apps. A passing app build alone cannot qualify the firmware.
 
-Two clean builds of [player 152](https://github.com/SPYCEMAGIC/rockbox-y1/tree/10443aa30c1c86208e2a3def7911718223705166) in one pinned environment produced the same unsigned APK SHA-256, `56d49b745ced39846780122c0251482e089cae7c5c63518ecfe74bf8fc6c9784`. The [archive metadata guidance](https://reproducible-builds.org/docs/archives/) explains why order and timestamps matter. An independent toolchain rebuild remains open.
+Two clean builds of [player 152](https://github.com/SPYCEMAGIC/rockbox-y1/tree/10443aa30c1c86208e2a3def7911718223705166) in one pinned environment produced the same unsigned APK SHA-256, `56d49b745ced39846780122c0251482e089cae7c5c63518ecfe74bf8fc6c9784`. The [archive metadata guidance](https://reproducible-builds.org/docs/archives/) explains why order and timestamps matter. A [fresh SDK reconstruction](build-verification.md) on the same host reproduced all payloads except the recorded Ubuntu GCC package revision. Freeze the host packages and verify on a second machine.
 
 ## Qualification sequence
 
