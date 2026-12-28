@@ -8,9 +8,10 @@ from check_licences import check, check_player
 
 class Policy(unittest.TestCase):
     def test_privacy(self):
-        for path in ['test.img', 'signing/a', 'captures/a', 'backup.jks', 'a.zip']:
+        for path in ['test.img', 'signing/a', 'captures/a', 'backup.jks', 'a.zip', 'device.mobileprovision', 'private.p8', 'imei='+'2'*15]:
             self.assertTrue(list(checks(path, b'')))
-        for data in [b'/U'+b'sers/example/source', b'imei='+b'1'*15,
+        for data in [b'/U'+b'sers/example/source', b'/ho'+b'me/example/log',
+                     b'/Vo'+b'lumes/unit/share', b'/var/fol'+b'ders/abc/temp', b'imei='+b'1'*15,
                      b'github_' + b'pat_' + b'A'*40, bytes(1)]:
             self.assertTrue(list(checks('readme.md',data)))
         self.assertFalse(list(checks('guide.md', b'Use synthetic media')))

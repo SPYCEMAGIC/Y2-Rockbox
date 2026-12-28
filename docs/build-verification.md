@@ -7,14 +7,14 @@ The [reviewed player](../rockbox) is an Android app. Compiling it requires neith
 ## Reproduce the comparison
 
 1. Use the [creator guide](CREATOR_GUIDE.md#reproduce-the-reviewed-source) to initialise the player. Record the commit with `git -C rockbox rev-parse HEAD`.
-2. Follow the [build recipe for player 155](https://github.com/SPYCEMAGIC/rockbox-y1/blob/1bd47fd98f3aee774d9bd4904a04be255d3cfeb0/tools/y2-build/README.md). Use the published archive hashes and review SDK terms. Keep every output outside the checkout.
+2. Follow the [build recipe for player 155](https://github.com/SPYCEMAGIC/rockbox-y1/blob/437995f3ca50b291d504902ce37f57af92077a4a/tools/y2-build/README.md). Use the published archive hashes and review SDK terms. Keep every output outside the checkout.
 3. Build twice from the same commit and image ID into empty directories. Compare with `python3 -B tools/y2-check/resources.py` from the player directory, passing both APK paths. Require identical bytes for the same inputs.
 4. Reconstruct the environment separately and repeat. Compare the nested resources as well as the outer APK. Retain compiler package versions, base image digest and SDK revisions alongside the results.
 5. If the hashes differ, inspect member names, contents and attributes. Keep the original files intact. Changing a compiler record to force equality invalidates the comparison.
 
 ## Player 155 reference
 
-The reviewed source is `1bd47fd98f3aee774d9bd4904a04be255d3cfeb0`. Two fresh containers on one host produced identical unsigned APKs and inventories. Compare unsigned APK SHA-256 `c4e4d1b333f5300f2cdae9bea1ee438674c73eb4effb66f8e21a9d153d0c6dc2` and the [CycloneDX file inventory](development/player-155.cdx.json). The inventory covers 273 files, expanding the nested resource archive. It supplies hashes only. Rights clearance is tracked in the [register](../THIRD_PARTY_NOTICES.md).
+The reviewed source is `437995f3ca50b291d504902ce37f57af92077a4a`. Two fresh containers on one host produced identical unsigned APKs and inventories. Compare unsigned APK SHA-256 `91c54c5b0ab6961d4c67175d79fe19221c5d0e5e7b86d901e1c9d233b70c5afb` and the [CycloneDX file inventory](development/player-155.cdx.json). The inventory covers 273 files, expanding the nested resource archive. It supplies hashes only. Rights clearance is tracked in the [register](../THIRD_PARTY_NOTICES.md).
 
 The [329-package environment](development/packages-155.tsv) gives package name, version and architecture from the offline Linux AMD64 image. Record your environment with the command below and compare from the parent checkout. Use your locally reconstructed SDK image ID. Check every difference before interpreting a mismatch.
 
