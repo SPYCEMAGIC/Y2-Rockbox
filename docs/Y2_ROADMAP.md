@@ -1,12 +1,26 @@
 # Y2 development roadmap
 
-28 December 2026 · Source development is open. The next firmware is on hold. Historical beta instructions apply only to the exact package they describe.
+2 January 2027 · Source development is open. The next firmware is on hold. Historical beta instructions apply only to the exact package they describe.
 
 **Goal** — An offline player that preserves libraries and listening position, starts predictably, keeps Stock available and can be recovered without relying on a working Android installation.
 
 [Engineering board](https://spycemagic.github.io/Y2-Rockbox/) · [V2.6 milestone](https://github.com/SPYCEMAGIC/Y2-Rockbox/milestone/1)
 
 The board reads live issues from the milestone. If GitHub is unavailable it labels the dated fallback snapshot. Use the milestone for the authoritative list. No target date is implied.
+
+## Player 156 contribution review
+
+[Review the source changes](https://github.com/SPYCEMAGIC/rockbox-y1/pull/2) · [Exact source](https://github.com/SPYCEMAGIC/rockbox-y1/tree/6fc2513f13133b434cb3a9811c9c3bd7ce8f973d) · [Run the host checks](https://github.com/SPYCEMAGIC/rockbox-y1/blob/6fc2513f13133b434cb3a9811c9c3bd7ce8f973d/tools/y2-check/migration/README.md)
+
+Player 156 identifies a development app. The project checkout still pins an earlier reference. Use the exact source link above to review these changes. No firmware or updater package accompanies this work.
+
+| Topic | Implemented and checked on the host | Evidence still needed |
+|---|---|---|
+| [LCD settings #52](https://github.com/SPYCEMAGIC/Y2-Rockbox/issues/52) | The empty menu now exposes brightness and device-wide Android timeout. Tests cover cancellation, rejected writes and readback. Thanks to adamj02090830 for the report and proposed controls. | Confirm wheel navigation, persistence and sleep behaviour on Y2. Track boot brightness separately in #22. |
+| [Library #25](https://github.com/SPYCEMAGIC/Y2-Rockbox/issues/25) | Preserve nested and unavailable paths, reject partial saves and recover pending settings. Synthetic scans cover 11,000 tracks and injected storage failures. | Exercise Android cold restarts with and without removable storage. Check a large exFAT library after interruption. |
+| [Upgrades #26](https://github.com/SPYCEMAGIC/Y2-Rockbox/issues/26) and [migration review #44](https://github.com/SPYCEMAGIC/Y2-Rockbox/issues/44) | Stage replacements before recording completion. Check folder and pitch viewers for corruption. Host tests cover abrupt exits, retry and retained edits. | Verify downgrade, storage loss, backup restoration and launch cost on slow media. Confirm both viewers launch and return to playback. |
+
+Contributors can add a failing fixture or a minimal source patch. Include the source revision, test command, expected outcome and actual result. Use synthetic paths and omit personal files, identifiers and raw logs.
 
 ## Three primary blockers for V2.6
 
@@ -52,7 +66,7 @@ The historical beta feedback tracker, updater artwork and community invitation r
 
 ## Where to help
 
-See [contribution instructions](../CONTRIBUTING.md) and [support answers](Y2_SUPPORT.md). The first source branch covers database recovery, library selection, pitch controls and audiobook playback. Host tests cover synthetic media and injected storage errors. Device results for that exact revision remain outstanding.
+See [contribution instructions](../CONTRIBUTING.md) and [support answers](Y2_SUPPORT.md). The player branch covers database recovery, library selection, pitch controls and audiobook playback. Host tests cover synthetic media and injected storage errors. Device results for that exact revision remain outstanding.
 
 | Reports | Next evidence |
 |---|---|
